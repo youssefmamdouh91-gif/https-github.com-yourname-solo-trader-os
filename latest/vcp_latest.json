@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "metadata": {
-    "generated_at": "2026-11-25 23:54:31",
+    "generated_at": "2026-11-28 22:20:03",
     "universe_description": "S&P 500 (503 stocks)",
-    "max_candidates": 280,
+    "max_candidates": 294,
     "ext_threshold": 8.0,
     "tuning_params": {
       "min_contractions": 2,
@@ -20,9 +20,9 @@
     },
     "funnel": {
       "universe": 503,
-      "pre_filter_passed": 280,
-      "trend_template_passed": 156,
-      "vcp_candidates": 154
+      "pre_filter_passed": 294,
+      "trend_template_passed": 158,
+      "vcp_candidates": 156
     },
     "api_stats": {
       "cache_entries": 505,
@@ -32,74 +32,267 @@
   },
   "results": [
     {
+      "symbol": "HUM",
+      "company_name": "Humana",
+      "sector": "Health Care",
+      "price": 405.4599914550781,
+      "market_cap": 0,
+      "composite_score": 68.7,
+      "quality_rating": "Developing VCP",
+      "rating": "No VCP",
+      "rating_description": "Does not qualify as a VCP setup",
+      "guidance": "Not actionable as VCP",
+      "valid_vcp": true,
+      "execution_state": "Damaged",
+      "execution_state_reasons": [
+        "Price $405.46 below SMA50 $410.09"
+      ],
+      "pattern_type": "Damaged",
+      "wide_and_loose": false,
+      "state_cap_applied": true,
+      "cap_reason": "State cap from Damaged: Developing VCP \u2192 No VCP",
+      "sma200_distance_pct": 23.9,
+      "distance_from_pivot_pct": -3.46,
+      "weakest_component": "Volume Pattern",
+      "weakest_score": 30,
+      "strongest_component": "Relative Strength",
+      "strongest_score": 100,
+      "trend_template": {
+        "score": 85.8,
+        "raw_score": 85.8,
+        "passed": true,
+        "extended_penalty": 0,
+        "sma200_penalty": 0,
+        "sma50_distance_pct": -1.13,
+        "sma200_distance_pct": 23.94,
+        "criteria_passed": 6,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $405.46 vs SMA150 $374.63 / SMA200 $327.13"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $374.63 vs SMA200 $327.13"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $327.13 vs 22d ago $306.24"
+          },
+          "c4_price_above_sma50": {
+            "passed": false,
+            "detail": "Price $405.46 vs SMA50 $410.09"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "148.6% above 52w low $163.11 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "12.4% below 52w high $462.87 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 95 (need > 70)"
+          }
+        },
+        "sma50": 410.09,
+        "sma150": 374.63,
+        "sma200": 327.13,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 60,
+        "valid_vcp": true,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 25,
+            "high_price": 428.88,
+            "high_date": "2026-07-16",
+            "low_idx": 39,
+            "low_price": 353.69,
+            "low_date": "2026-08-05",
+            "depth_pct": 17.53,
+            "duration_days": 14
+          },
+          {
+            "label": "T2",
+            "high_idx": 63,
+            "high_price": 419.97,
+            "high_date": "2026-09-09",
+            "low_idx": 73,
+            "low_price": 369.13,
+            "low_date": "2026-09-23",
+            "depth_pct": 12.11,
+            "duration_days": 10
+          }
+        ],
+        "num_contractions": 2,
+        "pivot_price": 419.97,
+        "pattern_duration_days": 48,
+        "validation": {
+          "valid": true,
+          "issues": [],
+          "contraction_ratios": [
+            0.691
+          ],
+          "t1_depth": 17.53
+        },
+        "atr_value": 22.4414,
+        "atr_compression_ratio": 1.296,
+        "wide_and_loose": false,
+        "right_side_range_ratio": 4.869,
+        "error": null
+      },
+      "volume_pattern": {
+        "score": 30,
+        "dry_up_ratio": 1.221,
+        "avg_volume_50d": 1642108,
+        "avg_volume_recent_10d": 2005180,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 5,
+        "down_volume_days_20d": 6,
+        "net_accumulation": -1,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 935372,
+          "zone_a_ratio": 0.57,
+          "zone_b_avg_volume": 2005180,
+          "zone_b_ratio": 1.221,
+          "zone_c_volume": null,
+          "zone_c_ratio": null
+        },
+        "contraction_volume_trend": {
+          "declining": true,
+          "contraction_volumes": [
+            1647640,
+            935372
+          ]
+        }
+      },
+      "pivot_proximity": {
+        "score": 75,
+        "distance_from_pivot_pct": -3.46,
+        "entry_price": 419.97,
+        "pivot_price": 419.97,
+        "stop_loss_price": 365.44,
+        "take_profit_price": 529.03,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": 9.87,
+        "trade_status": "NEAR PIVOT (2-5% below)",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 100,
+        "rs_rank_estimate": 95,
+        "weighted_rs": 45.33,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 5.17,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 10.5
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 32.75,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 36.48
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 112.8,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 106.62
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 70.45,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 62.55
+          }
+        ],
+        "error": null,
+        "rs_percentile": 97
+      },
+      "entry_ready": false
+    },
+    {
       "symbol": "WTW",
       "company_name": "Willis Towers Watson",
       "sector": "Financials",
-      "price": 352.55999755859375,
+      "price": 359.8500061035156,
       "market_cap": 0,
-      "composite_score": 67.8,
+      "composite_score": 64.5,
       "quality_rating": "Developing VCP",
       "rating": "Developing VCP",
       "rating_description": "VCP forming but not yet actionable",
       "guidance": "Watchlist - wait for tighter contraction near pivot",
       "valid_vcp": false,
-      "execution_state": "Breakout",
+      "execution_state": "Early-post-breakout",
       "execution_state_reasons": [
-        "+0.3% above pivot with volume confirmation"
+        "+2.4% above pivot (volume unconfirmed)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 18.3,
-      "distance_from_pivot_pct": 0.3,
+      "sma200_distance_pct": 20.6,
+      "distance_from_pivot_pct": 2.37,
       "weakest_component": "Contraction Quality",
       "weakest_score": 30,
-      "strongest_component": "Pivot Proximity",
-      "strongest_score": 100,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 90,
       "trend_template": {
-        "score": 95,
+        "score": 90,
         "raw_score": 100,
         "passed": true,
-        "extended_penalty": -5,
+        "extended_penalty": -10,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 11.71,
-        "sma200_distance_pct": 18.33,
+        "sma50_distance_pct": 13.66,
+        "sma200_distance_pct": 20.62,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $352.56 vs SMA150 $299.70 / SMA200 $297.94"
+            "detail": "Price $359.85 vs SMA150 $300.18 / SMA200 $298.34"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $299.70 vs SMA200 $297.94"
+            "detail": "SMA150 $300.18 vs SMA200 $298.34"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $297.94 vs 22d ago $296.80"
+            "detail": "SMA200 today $298.34 vs 22d ago $296.75"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $352.56 vs SMA50 $315.62"
+            "detail": "Price $359.85 vs SMA50 $316.59"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "46.5% above 52w low $240.61 (need >= 25%)"
+            "detail": "49.6% above 52w low $240.61 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "1.1% below 52w high $356.44 (need <= 25%)"
+            "detail": "0.1% below 52w high $360.22 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
             "detail": "RS Rank: 80 (need > 70)"
           }
         },
-        "sma50": 315.62,
-        "sma150": 299.7,
-        "sma200": 297.94,
+        "sma50": 316.59,
+        "sma150": 300.18,
+        "sma200": 298.34,
         "error": null
       },
       "vcp_pattern": {
@@ -108,10 +301,10 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 43,
+            "high_idx": 42,
             "high_price": 345.52,
             "high_date": "2026-08-10",
-            "low_idx": 48,
+            "low_idx": 47,
             "low_price": 325.66,
             "low_date": "2026-08-17",
             "depth_pct": 5.75,
@@ -119,10 +312,10 @@
           },
           {
             "label": "T2",
-            "high_idx": 54,
+            "high_idx": 53,
             "high_price": 351.51,
             "high_date": "2026-08-25",
-            "low_idx": 66,
+            "low_idx": 65,
             "low_price": 311.48,
             "low_date": "2026-09-11",
             "depth_pct": 11.39,
@@ -143,30 +336,30 @@
           ],
           "t1_depth": 5.75
         },
-        "atr_value": 9.1029,
-        "atr_compression_ratio": 1.148,
+        "atr_value": 9.3321,
+        "atr_compression_ratio": 1.167,
         "wide_and_loose": false,
-        "right_side_range_ratio": 3.934,
+        "right_side_range_ratio": 4.304,
         "error": null
       },
       "volume_pattern": {
-        "score": 70,
-        "dry_up_ratio": 0.811,
-        "avg_volume_50d": 577266,
-        "avg_volume_recent_10d": 467940,
-        "breakout_volume_detected": true,
-        "breakout_volume_score": 80,
+        "score": 60,
+        "dry_up_ratio": 0.967,
+        "avg_volume_50d": 577562,
+        "avg_volume_recent_10d": 558250,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
         "up_volume_days_20d": 6,
-        "down_volume_days_20d": 2,
-        "net_accumulation": 4,
+        "down_volume_days_20d": 1,
+        "net_accumulation": 5,
         "error": null,
         "zone_analysis": {
           "zone_a_avg_volume": 417661,
-          "zone_a_ratio": 0.724,
-          "zone_b_avg_volume": 467940,
-          "zone_b_ratio": 0.811,
-          "zone_c_volume": 1247116,
-          "zone_c_ratio": 2.16
+          "zone_a_ratio": 0.723,
+          "zone_b_avg_volume": 558250,
+          "zone_b_ratio": 0.967,
+          "zone_c_volume": 369300,
+          "zone_c_ratio": 0.639
         },
         "contraction_volume_trend": {
           "declining": true,
@@ -177,454 +370,53 @@
         }
       },
       "pivot_proximity": {
-        "score": 100,
-        "distance_from_pivot_pct": 0.3,
+        "score": 90,
+        "distance_from_pivot_pct": 2.37,
         "entry_price": 351.51,
         "pivot_price": 351.51,
         "stop_loss_price": 308.37,
         "take_profit_price": 437.79,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 12.53,
-        "trade_status": "BREAKOUT CONFIRMED",
+        "risk_pct": 14.31,
+        "trade_status": "ABOVE PIVOT (within 3%)",
         "error": null
       },
       "relative_strength": {
-        "score": 50,
+        "score": 60,
         "rs_rank_estimate": 80,
-        "weighted_rs": 16.18,
+        "weighted_rs": 16.79,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 3.82,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 10.88
+            "stock_return_pct": 4.68,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 10.02
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 39.9,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 44.92
+            "stock_return_pct": 44.13,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 47.85
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 14.36,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 10.38
+            "stock_return_pct": 17.92,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 11.75
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 11.04,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 3.86
+            "stock_return_pct": 12.24,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 4.34
           }
         ],
         "error": null,
-        "rs_percentile": 39
-      },
-      "entry_ready": false
-    },
-    {
-      "symbol": "EW",
-      "company_name": "Edwards Lifesciences",
-      "sector": "Health Care",
-      "price": 106.36000061035156,
-      "market_cap": 0,
-      "composite_score": 65.2,
-      "quality_rating": "Developing VCP",
-      "rating": "Weak VCP",
-      "rating_description": "Some VCP characteristics but incomplete",
-      "guidance": "Monitor only - pattern needs more development",
-      "valid_vcp": true,
-      "execution_state": "Overextended",
-      "execution_state_reasons": [
-        "+13.3% above pivot (> 10%)"
-      ],
-      "pattern_type": "Extended Leader",
-      "wide_and_loose": false,
-      "state_cap_applied": true,
-      "cap_reason": "State cap from Overextended: Developing VCP \u2192 Weak VCP",
-      "sma200_distance_pct": 21.7,
-      "distance_from_pivot_pct": 13.26,
-      "weakest_component": "Pivot Proximity",
-      "weakest_score": 35,
-      "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 90,
-      "trend_template": {
-        "score": 90,
-        "raw_score": 100,
-        "passed": true,
-        "extended_penalty": -10,
-        "sma200_penalty": 0,
-        "sma50_distance_pct": 13.93,
-        "sma200_distance_pct": 21.75,
-        "criteria_passed": 7,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $106.36 vs SMA150 $89.30 / SMA200 $87.36"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $89.30 vs SMA200 $87.36"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $87.36 vs 22d ago $85.26"
-          },
-          "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $106.36 vs SMA50 $93.36"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "42.5% above 52w low $74.66 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "1.5% below 52w high $108.00 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
-          }
-        },
-        "sma50": 93.36,
-        "sma150": 89.3,
-        "sma200": 87.36,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 60,
-        "valid_vcp": true,
-        "contractions": [
-          {
-            "label": "T1",
-            "high_idx": 19,
-            "high_price": 96.29,
-            "high_date": "2026-07-07",
-            "low_idx": 33,
-            "low_price": 81.16,
-            "low_date": "2026-07-27",
-            "depth_pct": 15.71,
-            "duration_days": 14
-          },
-          {
-            "label": "T2",
-            "high_idx": 44,
-            "high_price": 93.91,
-            "high_date": "2026-08-11",
-            "low_idx": 66,
-            "low_price": 83.81,
-            "low_date": "2026-09-11",
-            "depth_pct": 10.75,
-            "duration_days": 22
-          }
-        ],
-        "num_contractions": 2,
-        "pivot_price": 93.91,
-        "pattern_duration_days": 47,
-        "validation": {
-          "valid": true,
-          "issues": [],
-          "contraction_ratios": [
-            0.684
-          ],
-          "t1_depth": 15.71
-        },
-        "atr_value": 2.8139,
-        "atr_compression_ratio": 1.066,
-        "wide_and_loose": false,
-        "right_side_range_ratio": 3.769,
-        "error": null
-      },
-      "volume_pattern": {
-        "score": 60,
-        "dry_up_ratio": 0.934,
-        "avg_volume_50d": 4197375,
-        "avg_volume_recent_10d": 3922030,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 8,
-        "down_volume_days_20d": 3,
-        "net_accumulation": 5,
-        "error": null,
-        "zone_analysis": {
-          "zone_a_avg_volume": 2786860,
-          "zone_a_ratio": 0.664,
-          "zone_b_avg_volume": 3922030,
-          "zone_b_ratio": 0.934,
-          "zone_c_volume": 2996766,
-          "zone_c_ratio": 0.714
-        },
-        "contraction_volume_trend": {
-          "declining": true,
-          "contraction_volumes": [
-            5525733,
-            2786860
-          ]
-        }
-      },
-      "pivot_proximity": {
-        "score": 35,
-        "distance_from_pivot_pct": 13.26,
-        "entry_price": 93.91,
-        "pivot_price": 93.91,
-        "stop_loss_price": 82.97,
-        "take_profit_price": 115.79,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": 21.99,
-        "trade_status": "EXTENDED - Very high chase risk",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 70,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 23.52,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 18.24,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 25.3
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 23.73,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 28.75
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 23.82,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 19.84
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 25.56,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 18.38
-          }
-        ],
-        "error": null,
-        "rs_percentile": 70
-      },
-      "entry_ready": false
-    },
-    {
-      "symbol": "HUM",
-      "company_name": "Humana",
-      "sector": "Health Care",
-      "price": 406.510009765625,
-      "market_cap": 0,
-      "composite_score": 64.0,
-      "quality_rating": "Developing VCP",
-      "rating": "No VCP",
-      "rating_description": "Does not qualify as a VCP setup",
-      "guidance": "Not actionable as VCP",
-      "valid_vcp": false,
-      "execution_state": "Damaged",
-      "execution_state_reasons": [
-        "Price $406.51 below SMA50 $409.67"
-      ],
-      "pattern_type": "Damaged",
-      "wide_and_loose": false,
-      "state_cap_applied": true,
-      "cap_reason": "State cap from Damaged: Developing VCP \u2192 No VCP",
-      "sma200_distance_pct": 24.7,
-      "distance_from_pivot_pct": -1.71,
-      "weakest_component": "Volume Pattern",
-      "weakest_score": 20,
-      "strongest_component": "Relative Strength",
-      "strongest_score": 100,
-      "trend_template": {
-        "score": 85.8,
-        "raw_score": 85.8,
-        "passed": true,
-        "extended_penalty": 0,
-        "sma200_penalty": 0,
-        "sma50_distance_pct": -0.77,
-        "sma200_distance_pct": 24.7,
-        "criteria_passed": 6,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $406.51 vs SMA150 $373.36 / SMA200 $325.98"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $373.36 vs SMA200 $325.98"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $325.98 vs 22d ago $305.55"
-          },
-          "c4_price_above_sma50": {
-            "passed": false,
-            "detail": "Price $406.51 vs SMA50 $409.67"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "149.2% above 52w low $163.11 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "12.2% below 52w high $462.87 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 95 (need > 70)"
-          }
-        },
-        "sma50": 409.67,
-        "sma150": 373.36,
-        "sma200": 325.98,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 40,
-        "valid_vcp": false,
-        "contractions": [
-          {
-            "label": "T1",
-            "high_idx": 26,
-            "high_price": 428.88,
-            "high_date": "2026-07-16",
-            "low_idx": 40,
-            "low_price": 353.69,
-            "low_date": "2026-08-05",
-            "depth_pct": 17.53,
-            "duration_days": 14
-          },
-          {
-            "label": "T2",
-            "high_idx": 64,
-            "high_price": 419.97,
-            "high_date": "2026-09-09",
-            "low_idx": 74,
-            "low_price": 369.13,
-            "low_date": "2026-09-23",
-            "depth_pct": 12.11,
-            "duration_days": 10
-          },
-          {
-            "label": "T3",
-            "high_idx": 76,
-            "high_price": 413.57,
-            "high_date": "2026-09-25",
-            "low_idx": 85,
-            "low_price": 375.86,
-            "low_date": "2026-10-08",
-            "depth_pct": 9.12,
-            "duration_days": 9
-          }
-        ],
-        "num_contractions": 3,
-        "pivot_price": 413.57,
-        "pattern_duration_days": 59,
-        "validation": {
-          "valid": false,
-          "issues": [
-            "T3 (9.1%) does not contract vs T2 (12.1%), ratio=0.75 (need <= 0.7)"
-          ],
-          "contraction_ratios": [
-            0.691,
-            0.753
-          ],
-          "t1_depth": 17.53
-        },
-        "atr_value": 23.9632,
-        "atr_compression_ratio": 1.328,
-        "wide_and_loose": false,
-        "right_side_range_ratio": 4.889,
-        "error": null
-      },
-      "volume_pattern": {
-        "score": 20,
-        "dry_up_ratio": 1.269,
-        "avg_volume_50d": 1649953,
-        "avg_volume_recent_10d": 2094480,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 5,
-        "down_volume_days_20d": 6,
-        "net_accumulation": -1,
-        "error": null,
-        "zone_analysis": {
-          "zone_a_avg_volume": 1629920,
-          "zone_a_ratio": 0.988,
-          "zone_b_avg_volume": 2094480,
-          "zone_b_ratio": 1.269,
-          "zone_c_volume": null,
-          "zone_c_ratio": null
-        },
-        "contraction_volume_trend": {
-          "declining": false,
-          "contraction_volumes": [
-            1647640,
-            935372,
-            1629920
-          ]
-        }
-      },
-      "pivot_proximity": {
-        "score": 90,
-        "distance_from_pivot_pct": -1.71,
-        "entry_price": 413.57,
-        "pivot_price": 413.57,
-        "stop_loss_price": 372.1,
-        "take_profit_price": 496.51,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": 8.46,
-        "trade_status": "AT PIVOT (within 2%)",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 100,
-        "rs_rank_estimate": 95,
-        "weighted_rs": 48.34,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 3.54,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 10.59
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 31.68,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 36.71
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 117.58,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 113.61
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 77.36,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 70.19
-          }
-        ],
-        "error": null,
-        "rs_percentile": 97
+        "rs_percentile": 49
       },
       "entry_ready": false
     },
@@ -632,9 +424,9 @@
       "symbol": "PRU",
       "company_name": "Prudential Financial",
       "sector": "Financials",
-      "price": 120.22000122070312,
+      "price": 122.06999969482422,
       "market_cap": 0,
-      "composite_score": 61.5,
+      "composite_score": 64.5,
       "quality_rating": "Developing VCP",
       "rating": "Developing VCP",
       "rating_description": "VCP forming but not yet actionable",
@@ -642,16 +434,16 @@
       "valid_vcp": false,
       "execution_state": "Early-post-breakout",
       "execution_state_reasons": [
-        "+0.4% above pivot (volume unconfirmed)"
+        "+1.9% above pivot (volume unconfirmed)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 9.5,
-      "distance_from_pivot_pct": 0.38,
-      "weakest_component": "Relative Strength",
-      "weakest_score": 20,
+      "sma200_distance_pct": 11.1,
+      "distance_from_pivot_pct": 1.92,
+      "weakest_component": "Contraction Quality",
+      "weakest_score": 40,
       "strongest_component": "Trend Template (Stage 2)",
       "strongest_score": 100,
       "trend_template": {
@@ -660,43 +452,43 @@
         "passed": true,
         "extended_penalty": 0,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 2.27,
-        "sma200_distance_pct": 9.45,
+        "sma50_distance_pct": 3.77,
+        "sma200_distance_pct": 11.05,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $120.22 vs SMA150 $113.83 / SMA200 $109.84"
+            "detail": "Price $122.07 vs SMA150 $114.01 / SMA200 $109.92"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $113.83 vs SMA200 $109.84"
+            "detail": "SMA150 $114.01 vs SMA200 $109.92"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $109.84 vs 22d ago $108.64"
+            "detail": "SMA200 today $109.92 vs 22d ago $108.62"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $120.22 vs SMA50 $117.55"
+            "detail": "Price $122.07 vs SMA50 $117.63"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "30.8% above 52w low $91.89 (need >= 25%)"
+            "detail": "32.8% above 52w low $91.89 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "6.6% below 52w high $128.78 (need <= 25%)"
+            "detail": "5.2% below 52w high $128.78 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
             "detail": "RS Rank: 80 (need > 70)"
           }
         },
-        "sma50": 117.55,
-        "sma150": 113.83,
-        "sma200": 109.84,
+        "sma50": 117.63,
+        "sma150": 114.01,
+        "sma200": 109.92,
         "error": null
       },
       "vcp_pattern": {
@@ -705,10 +497,10 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 34,
+            "high_idx": 33,
             "high_price": 124.57,
             "high_date": "2026-07-28",
-            "low_idx": 40,
+            "low_idx": 39,
             "low_price": 117.63,
             "low_date": "2026-08-05",
             "depth_pct": 5.57,
@@ -716,10 +508,10 @@
           },
           {
             "label": "T2",
-            "high_idx": 48,
+            "high_idx": 47,
             "high_price": 126.33,
             "high_date": "2026-08-17",
-            "low_idx": 59,
+            "low_idx": 58,
             "low_price": 116.61,
             "low_date": "2026-09-01",
             "depth_pct": 7.69,
@@ -727,10 +519,10 @@
           },
           {
             "label": "T3",
-            "high_idx": 62,
+            "high_idx": 61,
             "high_price": 123.57,
             "high_date": "2026-09-04",
-            "low_idx": 69,
+            "low_idx": 68,
             "low_price": 115.32,
             "low_date": "2026-09-16",
             "depth_pct": 6.68,
@@ -738,10 +530,10 @@
           },
           {
             "label": "T4",
-            "high_idx": 72,
+            "high_idx": 71,
             "high_price": 119.77,
             "high_date": "2026-09-21",
-            "low_idx": 81,
+            "low_idx": 80,
             "low_price": 110.61,
             "low_date": "2026-10-02",
             "depth_pct": 7.65,
@@ -766,17 +558,17 @@
           ],
           "t1_depth": 5.57
         },
-        "atr_value": 2.7743,
-        "atr_compression_ratio": 1.008,
+        "atr_value": 2.7243,
+        "atr_compression_ratio": 1.021,
         "wide_and_loose": false,
-        "right_side_range_ratio": 4.313,
+        "right_side_range_ratio": 2.641,
         "error": null
       },
       "volume_pattern": {
         "score": 50,
-        "dry_up_ratio": 0.955,
-        "avg_volume_50d": 1738583,
-        "avg_volume_recent_10d": 1660230,
+        "dry_up_ratio": 0.975,
+        "avg_volume_50d": 1729868,
+        "avg_volume_recent_10d": 1685800,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
         "up_volume_days_20d": 5,
@@ -785,11 +577,11 @@
         "error": null,
         "zone_analysis": {
           "zone_a_avg_volume": 1460220,
-          "zone_a_ratio": 0.84,
-          "zone_b_avg_volume": 1660230,
-          "zone_b_ratio": 0.955,
-          "zone_c_volume": 1369073,
-          "zone_c_ratio": 0.787
+          "zone_a_ratio": 0.844,
+          "zone_b_avg_volume": 1685800,
+          "zone_b_ratio": 0.975,
+          "zone_c_volume": 775300,
+          "zone_c_ratio": 0.448
         },
         "contraction_volume_trend": {
           "declining": true,
@@ -803,60 +595,448 @@
       },
       "pivot_proximity": {
         "score": 90,
-        "distance_from_pivot_pct": 0.38,
+        "distance_from_pivot_pct": 1.92,
         "entry_price": 119.77,
         "pivot_price": 119.77,
         "stop_loss_price": 109.5,
         "take_profit_price": 140.31,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 8.92,
+        "risk_pct": 10.3,
         "trade_status": "ABOVE PIVOT (within 3%)",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 40,
+        "rs_rank_estimate": 80,
+        "weighted_rs": 12.43,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 1.9,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 7.24
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 21.29,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 25.02
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 24.08,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 17.91
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 12.66,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 4.77
+          }
+        ],
+        "error": null,
+        "rs_percentile": 22
+      },
+      "entry_ready": false
+    },
+    {
+      "symbol": "EMR",
+      "company_name": "Emerson Electric",
+      "sector": "Industrials",
+      "price": 162.2899932861328,
+      "market_cap": 0,
+      "composite_score": 64.5,
+      "quality_rating": "Developing VCP",
+      "rating": "Developing VCP",
+      "rating_description": "VCP forming but not yet actionable",
+      "guidance": "Watchlist - wait for tighter contraction near pivot",
+      "valid_vcp": true,
+      "execution_state": "Pre-breakout",
+      "execution_state_reasons": [
+        "-1.8% below pivot (forming pattern)"
+      ],
+      "pattern_type": "VCP-adjacent",
+      "wide_and_loose": false,
+      "state_cap_applied": false,
+      "cap_reason": null,
+      "sma200_distance_pct": 9.6,
+      "distance_from_pivot_pct": -1.79,
+      "weakest_component": "Relative Strength",
+      "weakest_score": 20,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 100,
+      "trend_template": {
+        "score": 100,
+        "raw_score": 100,
+        "passed": true,
+        "extended_penalty": 0,
+        "sma200_penalty": 0,
+        "sma50_distance_pct": 0.69,
+        "sma200_distance_pct": 9.58,
+        "criteria_passed": 7,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $162.29 vs SMA150 $150.82 / SMA200 $148.10"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $150.82 vs SMA200 $148.10"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $148.10 vs 22d ago $146.71"
+          },
+          "c4_price_above_sma50": {
+            "passed": true,
+            "detail": "Price $162.29 vs SMA50 $161.18"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "32.3% above 52w low $122.64 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "5.6% below 52w high $172.00 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 80 (need > 70)"
+          }
+        },
+        "sma50": 161.18,
+        "sma150": 150.82,
+        "sma200": 148.1,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 60,
+        "valid_vcp": true,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 44,
+            "high_price": 166.35,
+            "high_date": "2026-08-12",
+            "low_idx": 68,
+            "low_price": 144.4,
+            "low_date": "2026-09-16",
+            "depth_pct": 13.2,
+            "duration_days": 24
+          },
+          {
+            "label": "T2",
+            "high_idx": 82,
+            "high_price": 165.24,
+            "high_date": "2026-10-06",
+            "low_idx": 94,
+            "low_price": 154.52,
+            "low_date": "2026-10-22",
+            "depth_pct": 6.49,
+            "duration_days": 12
+          }
+        ],
+        "num_contractions": 2,
+        "pivot_price": 165.24,
+        "pattern_duration_days": 50,
+        "validation": {
+          "valid": true,
+          "issues": [],
+          "contraction_ratios": [
+            0.492
+          ],
+          "t1_depth": 13.2
+        },
+        "atr_value": 5.95,
+        "atr_compression_ratio": 1.293,
+        "wide_and_loose": false,
+        "right_side_range_ratio": 4.46,
+        "error": null
+      },
+      "volume_pattern": {
+        "score": 40,
+        "dry_up_ratio": 0.944,
+        "avg_volume_50d": 2838296,
+        "avg_volume_recent_10d": 2680130,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 6,
+        "down_volume_days_20d": 4,
+        "net_accumulation": 2,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 2878061,
+          "zone_a_ratio": 1.014,
+          "zone_b_avg_volume": 2680130,
+          "zone_b_ratio": 0.944,
+          "zone_c_volume": null,
+          "zone_c_ratio": null
+        },
+        "contraction_volume_trend": {
+          "declining": false,
+          "contraction_volumes": [
+            2145988,
+            2878061
+          ]
+        }
+      },
+      "pivot_proximity": {
+        "score": 90,
+        "distance_from_pivot_pct": -1.79,
+        "entry_price": 165.24,
+        "pivot_price": 165.24,
+        "stop_loss_price": 152.97,
+        "take_profit_price": 189.78,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": 5.74,
+        "trade_status": "AT PIVOT (within 2%)",
         "error": null
       },
       "relative_strength": {
         "score": 20,
         "rs_rank_estimate": 80,
-        "weighted_rs": 11.38,
+        "weighted_rs": 10.79,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": -0.12,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 6.93
+            "stock_return_pct": 4.58,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 9.91
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 19.49,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 24.51
+            "stock_return_pct": 12.84,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 16.56
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 17.51,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 13.53
+            "stock_return_pct": 7.66,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 1.48
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 12.16,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 4.98
+            "stock_return_pct": 23.98,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 16.08
           }
         ],
         "error": null,
-        "rs_percentile": 12
+        "rs_percentile": 10
+      },
+      "entry_ready": true
+    },
+    {
+      "symbol": "OKTA",
+      "company_name": "Okta, Inc.",
+      "sector": "Information Technology",
+      "price": 207.4600067138672,
+      "market_cap": 0,
+      "composite_score": 62.2,
+      "quality_rating": "Developing VCP",
+      "rating": "Weak VCP",
+      "rating_description": "Some VCP characteristics but incomplete",
+      "guidance": "Monitor only - pattern needs more development",
+      "valid_vcp": false,
+      "execution_state": "Overextended",
+      "execution_state_reasons": [
+        "SMA200 distance 54.8% > max 50%"
+      ],
+      "pattern_type": "VCP-adjacent",
+      "wide_and_loose": true,
+      "state_cap_applied": true,
+      "cap_reason": "State cap from Overextended: Developing VCP \u2192 Weak VCP",
+      "sma200_distance_pct": 54.8,
+      "distance_from_pivot_pct": -9.3,
+      "weakest_component": "Contraction Quality",
+      "weakest_score": 30,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 100,
+      "trend_template": {
+        "score": 100,
+        "raw_score": 100,
+        "passed": true,
+        "extended_penalty": 0,
+        "sma200_penalty": -10,
+        "sma50_distance_pct": 3.1,
+        "sma200_distance_pct": 54.83,
+        "criteria_passed": 7,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $207.46 vs SMA150 $153.19 / SMA200 $133.99"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $153.19 vs SMA200 $133.99"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $133.99 vs 22d ago $122.64"
+          },
+          "c4_price_above_sma50": {
+            "passed": true,
+            "detail": "Price $207.46 vs SMA50 $201.23"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "231.1% above 52w low $62.66 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "11.7% below 52w high $235.00 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 99 (need > 70)"
+          }
+        },
+        "sma50": 201.23,
+        "sma150": 153.19,
+        "sma200": 133.99,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 30,
+        "valid_vcp": false,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 86,
+            "high_price": 235.0,
+            "high_date": "2026-10-12",
+            "low_idx": 92,
+            "low_price": 183.6,
+            "low_date": "2026-10-20",
+            "depth_pct": 21.87,
+            "duration_days": 6
+          },
+          {
+            "label": "T2",
+            "high_idx": 98,
+            "high_price": 228.72,
+            "high_date": "2026-10-28",
+            "low_idx": 105,
+            "low_price": 164.18,
+            "low_date": "2026-11-06",
+            "depth_pct": 28.22,
+            "duration_days": 7
+          }
+        ],
+        "num_contractions": 2,
+        "pivot_price": 228.72,
+        "pattern_duration_days": 19,
+        "validation": {
+          "valid": false,
+          "issues": [
+            "T2 (28.2%) does not contract vs T1 (21.9%), ratio=1.29 (need <= 0.7)"
+          ],
+          "contraction_ratios": [
+            1.29
+          ],
+          "t1_depth": 21.87
+        },
+        "atr_value": 14.2458,
+        "atr_compression_ratio": 1.184,
+        "wide_and_loose": true,
+        "right_side_range_ratio": 3.953,
+        "error": null
+      },
+      "volume_pattern": {
+        "score": 40,
+        "dry_up_ratio": 0.799,
+        "avg_volume_50d": 4129162,
+        "avg_volume_recent_10d": 3297920,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 3,
+        "down_volume_days_20d": 4,
+        "net_accumulation": -1,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 8178300,
+          "zone_a_ratio": 1.981,
+          "zone_b_avg_volume": 3297920,
+          "zone_b_ratio": 0.799,
+          "zone_c_volume": null,
+          "zone_c_ratio": null
+        },
+        "contraction_volume_trend": {
+          "declining": false,
+          "contraction_volumes": [
+            3741528,
+            8178300
+          ]
+        }
+      },
+      "pivot_proximity": {
+        "score": 45,
+        "distance_from_pivot_pct": -9.3,
+        "entry_price": 228.72,
+        "pivot_price": 228.72,
+        "stop_loss_price": 162.54,
+        "take_profit_price": 361.08,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": 21.65,
+        "trade_status": "DEVELOPING (8-10% below)",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 100,
+        "rs_rank_estimate": 99,
+        "weighted_rs": 92.0,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 24.8,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 30.14
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 68.3,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 72.02
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 186.15,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 179.98
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 155.62,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 147.72
+          }
+        ],
+        "error": null,
+        "rs_percentile": 99
       },
       "entry_ready": false
     },
     {
-      "symbol": "ADP",
-      "company_name": "Automatic Data Processing",
-      "sector": "Industrials",
-      "price": 316.7200012207031,
+      "symbol": "EG",
+      "company_name": "Everest Group",
+      "sector": "Financials",
+      "price": 436.0,
       "market_cap": 0,
       "composite_score": 60.8,
       "quality_rating": "Developing VCP",
@@ -866,14 +1046,14 @@
       "valid_vcp": false,
       "execution_state": "Early-post-breakout",
       "execution_state_reasons": [
-        "+0.2% above pivot (volume unconfirmed)"
+        "+0.8% above pivot (volume unconfirmed)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 28.9,
-      "distance_from_pivot_pct": 0.18,
+      "sma200_distance_pct": 20.2,
+      "distance_from_pivot_pct": 0.78,
       "weakest_component": "Contraction Quality",
       "weakest_score": 0,
       "strongest_component": "Trend Template (Stage 2)",
@@ -884,311 +1064,113 @@
         "passed": true,
         "extended_penalty": -5,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 10.31,
-        "sma200_distance_pct": 28.92,
+        "sma50_distance_pct": 10.09,
+        "sma200_distance_pct": 20.25,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $316.72 vs SMA150 $258.25 / SMA200 $245.67"
+            "detail": "Price $436.00 vs SMA150 $372.43 / SMA200 $362.59"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $258.25 vs SMA200 $245.67"
+            "detail": "SMA150 $372.43 vs SMA200 $362.59"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $245.67 vs 22d ago $239.80"
+            "detail": "SMA200 today $362.59 vs 22d ago $352.32"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $316.72 vs SMA50 $287.12"
+            "detail": "Price $436.00 vs SMA50 $396.04"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "68.3% above 52w low $188.16 (need >= 25%)"
+            "detail": "42.4% above 52w low $306.09 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "0.9% below 52w high $319.56 (need <= 25%)"
+            "detail": "0.4% below 52w high $437.77 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
             "detail": "RS Rank: 90 (need > 70)"
           }
         },
-        "sma50": 287.12,
-        "sma150": 258.25,
-        "sma200": 245.67,
+        "sma50": 396.04,
+        "sma150": 372.43,
+        "sma200": 362.59,
         "error": null
       },
       "vcp_pattern": {
         "score": 0,
         "valid_vcp": false,
-        "contractions": [
-          {
-            "label": "T1",
-            "high_idx": 112,
-            "high_price": 316.14,
-            "high_date": "2026-11-16",
-            "low_idx": 117,
-            "low_price": 298.62,
-            "low_date": "2026-11-23",
-            "depth_pct": 5.54,
-            "duration_days": 5
-          }
-        ],
-        "num_contractions": 1,
-        "pivot_price": 316.14,
-        "atr_value": 6.5318,
-        "atr_compression_ratio": 0.94,
+        "contractions": [],
+        "num_contractions": 0,
+        "pivot_price": 432.6199951171875,
+        "atr_value": 8.4707,
+        "atr_compression_ratio": 0.952,
         "wide_and_loose": false,
         "right_side_range_ratio": null,
         "error": "Fewer than 2 contractions found"
       },
       "volume_pattern": {
         "score": 50,
-        "dry_up_ratio": 0.927,
-        "avg_volume_50d": 2220736,
-        "avg_volume_recent_10d": 2058950,
+        "dry_up_ratio": 0.93,
+        "avg_volume_50d": 431230,
+        "avg_volume_recent_10d": 401070,
         "breakout_volume_detected": false,
-        "breakout_volume_score": 30,
-        "up_volume_days_20d": 9,
-        "down_volume_days_20d": 5,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 5,
+        "down_volume_days_20d": 1,
         "net_accumulation": 4,
-        "error": null,
-        "zone_analysis": {
-          "zone_a_avg_volume": 2255983,
-          "zone_a_ratio": 1.016,
-          "zone_b_avg_volume": 2058950,
-          "zone_b_ratio": 0.927,
-          "zone_c_volume": 2262132,
-          "zone_c_ratio": 1.019
-        },
-        "contraction_volume_trend": {
-          "declining": false,
-          "contraction_volumes": [
-            2255983
-          ]
-        }
+        "error": null
       },
       "pivot_proximity": {
         "score": 90,
-        "distance_from_pivot_pct": 0.18,
-        "entry_price": 316.14,
-        "pivot_price": 316.14,
-        "stop_loss_price": 295.63,
-        "take_profit_price": 357.16,
+        "distance_from_pivot_pct": 0.78,
+        "entry_price": 432.62,
+        "pivot_price": 432.62,
+        "stop_loss_price": null,
+        "take_profit_price": null,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 6.66,
+        "risk_pct": null,
         "trade_status": "ABOVE PIVOT (within 3%)",
         "error": null
       },
       "relative_strength": {
         "score": 90,
         "rs_rank_estimate": 90,
-        "weighted_rs": 29.25,
+        "weighted_rs": 26.92,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 11.25,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 18.31
+            "stock_return_pct": 15.46,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 20.8
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 44.06,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 49.08
+            "stock_return_pct": 34.56,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 38.28
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 45.04,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 41.07
+            "stock_return_pct": 29.96,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 23.79
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 26.64,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 19.46
-          }
-        ],
-        "error": null,
-        "rs_percentile": 87
-      },
-      "entry_ready": false
-    },
-    {
-      "symbol": "BAX",
-      "company_name": "Baxter International",
-      "sector": "Health Care",
-      "price": 27.260000228881836,
-      "market_cap": 0,
-      "composite_score": 60.5,
-      "quality_rating": "Developing VCP",
-      "rating": "Developing VCP",
-      "rating_description": "VCP forming but not yet actionable",
-      "guidance": "Watchlist - wait for tighter contraction near pivot",
-      "valid_vcp": false,
-      "execution_state": "Pre-breakout",
-      "execution_state_reasons": [
-        "-2.7% below pivot (forming pattern)"
-      ],
-      "pattern_type": "VCP-adjacent",
-      "wide_and_loose": false,
-      "state_cap_applied": false,
-      "cap_reason": null,
-      "sma200_distance_pct": 24.8,
-      "distance_from_pivot_pct": -2.71,
-      "weakest_component": "Contraction Quality",
-      "weakest_score": 0,
-      "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 95,
-      "trend_template": {
-        "score": 95,
-        "raw_score": 100,
-        "passed": true,
-        "extended_penalty": -5,
-        "sma200_penalty": 0,
-        "sma50_distance_pct": 9.75,
-        "sma200_distance_pct": 24.79,
-        "criteria_passed": 7,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $27.26 vs SMA150 $23.03 / SMA200 $21.84"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $23.03 vs SMA200 $21.84"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $21.84 vs 22d ago $21.26"
-          },
-          "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $27.26 vs SMA50 $24.84"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "73.3% above 52w low $15.73 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "9.1% below 52w high $30.00 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
-          }
-        },
-        "sma50": 24.84,
-        "sma150": 23.03,
-        "sma200": 21.84,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 0,
-        "valid_vcp": false,
-        "contractions": [
-          {
-            "label": "T1",
-            "high_idx": 44,
-            "high_price": 28.02,
-            "high_date": "2026-08-11",
-            "low_idx": 72,
-            "low_price": 22.56,
-            "low_date": "2026-09-21",
-            "depth_pct": 19.49,
-            "duration_days": 28
-          }
-        ],
-        "num_contractions": 1,
-        "pivot_price": 28.02,
-        "atr_value": 0.9136,
-        "atr_compression_ratio": 1.057,
-        "wide_and_loose": false,
-        "right_side_range_ratio": null,
-        "error": "Fewer than 2 contractions found"
-      },
-      "volume_pattern": {
-        "score": 60,
-        "dry_up_ratio": 0.682,
-        "avg_volume_50d": 6824816,
-        "avg_volume_recent_10d": 4653470,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 4,
-        "down_volume_days_20d": 3,
-        "net_accumulation": 1,
-        "error": null,
-        "zone_analysis": {
-          "zone_a_avg_volume": 5762200,
-          "zone_a_ratio": 0.844,
-          "zone_b_avg_volume": 4653470,
-          "zone_b_ratio": 0.682,
-          "zone_c_volume": null,
-          "zone_c_ratio": null
-        },
-        "contraction_volume_trend": {
-          "declining": false,
-          "contraction_volumes": [
-            5762200
-          ]
-        }
-      },
-      "pivot_proximity": {
-        "score": 75,
-        "distance_from_pivot_pct": -2.71,
-        "entry_price": 28.02,
-        "pivot_price": 28.02,
-        "stop_loss_price": 22.33,
-        "take_profit_price": 39.4,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": 18.09,
-        "trade_status": "NEAR PIVOT (2-5% below)",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 90,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 28.74,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 5.13,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 12.18
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 41.61,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 46.63
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 33.89,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 29.91
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 49.94,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 42.77
+            "stock_return_pct": 38.84,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 30.94
           }
         ],
         "error": null,
@@ -1197,156 +1179,10 @@
       "entry_ready": false
     },
     {
-      "symbol": "FDS",
-      "company_name": "FactSet",
-      "sector": "Financials",
-      "price": 324.54998779296875,
-      "market_cap": 0,
-      "composite_score": 60.2,
-      "quality_rating": "Developing VCP",
-      "rating": "Developing VCP",
-      "rating_description": "VCP forming but not yet actionable",
-      "guidance": "Watchlist - wait for tighter contraction near pivot",
-      "valid_vcp": false,
-      "execution_state": "Pre-breakout",
-      "execution_state_reasons": [
-        "-4.3% below pivot (forming pattern)"
-      ],
-      "pattern_type": "VCP-adjacent",
-      "wide_and_loose": false,
-      "state_cap_applied": false,
-      "cap_reason": null,
-      "sma200_distance_pct": 26.3,
-      "distance_from_pivot_pct": -4.26,
-      "weakest_component": "Contraction Quality",
-      "weakest_score": 0,
-      "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 100,
-      "trend_template": {
-        "score": 100,
-        "raw_score": 100,
-        "passed": true,
-        "extended_penalty": 0,
-        "sma200_penalty": 0,
-        "sma50_distance_pct": 6.52,
-        "sma200_distance_pct": 26.34,
-        "criteria_passed": 7,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $324.55 vs SMA150 $271.25 / SMA200 $256.88"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $271.25 vs SMA200 $256.88"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $256.88 vs 22d ago $249.85"
-          },
-          "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $324.55 vs SMA50 $304.69"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "75.4% above 52w low $185.00 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "6.7% below 52w high $348.00 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
-          }
-        },
-        "sma50": 304.69,
-        "sma150": 271.25,
-        "sma200": 256.88,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 0,
-        "valid_vcp": false,
-        "contractions": [],
-        "num_contractions": 0,
-        "pivot_price": 338.989990234375,
-        "atr_value": 10.4568,
-        "atr_compression_ratio": 0.815,
-        "wide_and_loose": false,
-        "right_side_range_ratio": null,
-        "error": "Fewer than 2 contractions found"
-      },
-      "volume_pattern": {
-        "score": 60,
-        "dry_up_ratio": 0.629,
-        "avg_volume_50d": 702448,
-        "avg_volume_recent_10d": 441820,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 3,
-        "down_volume_days_20d": 2,
-        "net_accumulation": 1,
-        "error": null
-      },
-      "pivot_proximity": {
-        "score": 75,
-        "distance_from_pivot_pct": -4.26,
-        "entry_price": 338.99,
-        "pivot_price": 338.99,
-        "stop_loss_price": null,
-        "take_profit_price": null,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": null,
-        "trade_status": "NEAR PIVOT (2-5% below)",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 80,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 25.58,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 6.6,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 13.65
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 35.85,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 40.87
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 51.47,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 47.49
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 19.43,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 12.25
-          }
-        ],
-        "error": null,
-        "rs_percentile": 77
-      },
-      "entry_ready": false
-    },
-    {
       "symbol": "DXCM",
       "company_name": "Dexcom",
       "sector": "Health Care",
-      "price": 84.83999633789062,
+      "price": 85.1500015258789,
       "market_cap": 0,
       "composite_score": 60.2,
       "quality_rating": "Developing VCP",
@@ -1356,14 +1192,14 @@
       "valid_vcp": false,
       "execution_state": "Pre-breakout",
       "execution_state_reasons": [
-        "-4.5% below pivot (forming pattern)"
+        "-4.2% below pivot (forming pattern)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 12.3,
-      "distance_from_pivot_pct": -4.53,
+      "sma200_distance_pct": 12.6,
+      "distance_from_pivot_pct": -4.19,
       "weakest_component": "Contraction Quality",
       "weakest_score": 40,
       "strongest_component": "Trend Template (Stage 2)",
@@ -1374,43 +1210,43 @@
         "passed": true,
         "extended_penalty": 0,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 1.24,
-        "sma200_distance_pct": 12.32,
+        "sma50_distance_pct": 1.67,
+        "sma200_distance_pct": 12.6,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $84.84 vs SMA150 $78.38 / SMA200 $75.54"
+            "detail": "Price $85.15 vs SMA150 $78.53 / SMA200 $75.62"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $78.38 vs SMA200 $75.54"
+            "detail": "SMA150 $78.53 vs SMA200 $75.62"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $75.54 vs 22d ago $74.36"
+            "detail": "SMA200 today $75.62 vs 22d ago $74.41"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $84.84 vs SMA50 $83.80"
+            "detail": "Price $85.15 vs SMA50 $83.75"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "49.6% above 52w low $56.72 (need >= 25%)"
+            "detail": "50.1% above 52w low $56.72 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "8.4% below 52w high $92.59 (need <= 25%)"
+            "detail": "8.0% below 52w high $92.59 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
             "detail": "RS Rank: 80 (need > 70)"
           }
         },
-        "sma50": 83.8,
-        "sma150": 78.38,
-        "sma200": 75.54,
+        "sma50": 83.75,
+        "sma150": 78.53,
+        "sma200": 75.62,
         "error": null
       },
       "vcp_pattern": {
@@ -1419,10 +1255,10 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 59,
+            "high_idx": 58,
             "high_price": 92.34,
             "high_date": "2026-09-01",
-            "low_idx": 65,
+            "low_idx": 64,
             "low_price": 82.29,
             "low_date": "2026-09-10",
             "depth_pct": 10.88,
@@ -1430,10 +1266,10 @@
           },
           {
             "label": "T2",
-            "high_idx": 73,
+            "high_idx": 72,
             "high_price": 90.39,
             "high_date": "2026-09-22",
-            "low_idx": 83,
+            "low_idx": 82,
             "low_price": 82.86,
             "low_date": "2026-10-06",
             "depth_pct": 8.33,
@@ -1441,10 +1277,10 @@
           },
           {
             "label": "T3",
-            "high_idx": 91,
+            "high_idx": 90,
             "high_price": 88.87,
             "high_date": "2026-10-16",
-            "low_idx": 97,
+            "low_idx": 96,
             "low_price": 76.52,
             "low_date": "2026-10-26",
             "depth_pct": 13.9,
@@ -1466,28 +1302,28 @@
           ],
           "t1_depth": 10.88
         },
-        "atr_value": 2.8507,
-        "atr_compression_ratio": 1.084,
+        "atr_value": 2.5971,
+        "atr_compression_ratio": 1.026,
         "wide_and_loose": false,
-        "right_side_range_ratio": 4.304,
+        "right_side_range_ratio": 2.589,
         "error": null
       },
       "volume_pattern": {
         "score": 40,
-        "dry_up_ratio": 0.907,
-        "avg_volume_50d": 4373758,
-        "avg_volume_recent_10d": 3969050,
+        "dry_up_ratio": 0.911,
+        "avg_volume_50d": 4341852,
+        "avg_volume_recent_10d": 3954660,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
-        "up_volume_days_20d": 4,
+        "up_volume_days_20d": 3,
         "down_volume_days_20d": 4,
-        "net_accumulation": 0,
+        "net_accumulation": -1,
         "error": null,
         "zone_analysis": {
           "zone_a_avg_volume": 5517500,
-          "zone_a_ratio": 1.262,
-          "zone_b_avg_volume": 3969050,
-          "zone_b_ratio": 0.907,
+          "zone_a_ratio": 1.271,
+          "zone_b_avg_volume": 3954660,
+          "zone_b_ratio": 0.911,
           "zone_c_volume": null,
           "zone_c_ratio": null
         },
@@ -1502,60 +1338,60 @@
       },
       "pivot_proximity": {
         "score": 75,
-        "distance_from_pivot_pct": -4.53,
+        "distance_from_pivot_pct": -4.19,
         "entry_price": 88.87,
         "pivot_price": 88.87,
         "stop_loss_price": 75.75,
         "take_profit_price": 115.11,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 10.71,
+        "risk_pct": 11.04,
         "trade_status": "NEAR PIVOT (2-5% below)",
         "error": null
       },
       "relative_strength": {
         "score": 40,
         "rs_rank_estimate": 80,
-        "weighted_rs": 13.15,
+        "weighted_rs": 11.46,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": -4.98,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 2.07
+            "stock_return_pct": -6.24,
+            "sp500_return_pct": -5.33,
+            "relative_pct": -0.91
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 17.28,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 22.3
+            "stock_return_pct": 15.47,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 19.2
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 14.06,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 10.09
+            "stock_return_pct": 15.96,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 9.79
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 36.38,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 29.2
+            "stock_return_pct": 38.03,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 30.13
           }
         ],
         "error": null,
-        "rs_percentile": 21
+        "rs_percentile": 15
       },
       "entry_ready": false
     },
     {
-      "symbol": "OKTA",
-      "company_name": "Okta, Inc.",
-      "sector": "Information Technology",
-      "price": 201.77000427246094,
+      "symbol": "CPAY",
+      "company_name": "Corpay",
+      "sector": "Financials",
+      "price": 458.29998779296875,
       "market_cap": 0,
       "composite_score": 60.0,
       "quality_rating": "Developing VCP",
@@ -1565,256 +1401,61 @@
       "valid_vcp": false,
       "execution_state": "Overextended",
       "execution_state_reasons": [
-        "SMA200 distance 51.3% > max 50%"
-      ],
-      "pattern_type": "VCP-adjacent",
-      "wide_and_loose": true,
-      "state_cap_applied": true,
-      "cap_reason": "State cap from Overextended: Developing VCP \u2192 Weak VCP",
-      "sma200_distance_pct": 51.3,
-      "distance_from_pivot_pct": -11.78,
-      "weakest_component": "Contraction Quality",
-      "weakest_score": 30,
-      "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 100,
-      "trend_template": {
-        "score": 100,
-        "raw_score": 100,
-        "passed": true,
-        "extended_penalty": 0,
-        "sma200_penalty": -10,
-        "sma50_distance_pct": 0.44,
-        "sma200_distance_pct": 51.26,
-        "criteria_passed": 7,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $201.77 vs SMA150 $152.32 / SMA200 $133.39"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $152.32 vs SMA200 $133.39"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $133.39 vs 22d ago $121.97"
-          },
-          "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $201.77 vs SMA50 $200.88"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "222.0% above 52w low $62.66 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "14.1% below 52w high $235.00 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 99 (need > 70)"
-          }
-        },
-        "sma50": 200.88,
-        "sma150": 152.32,
-        "sma200": 133.39,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 30,
-        "valid_vcp": false,
-        "contractions": [
-          {
-            "label": "T1",
-            "high_idx": 87,
-            "high_price": 235.0,
-            "high_date": "2026-10-12",
-            "low_idx": 93,
-            "low_price": 183.6,
-            "low_date": "2026-10-20",
-            "depth_pct": 21.87,
-            "duration_days": 6
-          },
-          {
-            "label": "T2",
-            "high_idx": 99,
-            "high_price": 228.72,
-            "high_date": "2026-10-28",
-            "low_idx": 106,
-            "low_price": 164.18,
-            "low_date": "2026-11-06",
-            "depth_pct": 28.22,
-            "duration_days": 7
-          }
-        ],
-        "num_contractions": 2,
-        "pivot_price": 228.72,
-        "pattern_duration_days": 19,
-        "validation": {
-          "valid": false,
-          "issues": [
-            "T2 (28.2%) does not contract vs T1 (21.9%), ratio=1.29 (need <= 0.7)"
-          ],
-          "contraction_ratios": [
-            1.29
-          ],
-          "t1_depth": 21.87
-        },
-        "atr_value": 14.5954,
-        "atr_compression_ratio": 1.192,
-        "wide_and_loose": true,
-        "right_side_range_ratio": 3.955,
-        "error": null
-      },
-      "volume_pattern": {
-        "score": 40,
-        "dry_up_ratio": 0.777,
-        "avg_volume_50d": 4175342,
-        "avg_volume_recent_10d": 3243400,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 3,
-        "down_volume_days_20d": 4,
-        "net_accumulation": -1,
-        "error": null,
-        "zone_analysis": {
-          "zone_a_avg_volume": 8178300,
-          "zone_a_ratio": 1.959,
-          "zone_b_avg_volume": 3243400,
-          "zone_b_ratio": 0.777,
-          "zone_c_volume": null,
-          "zone_c_ratio": null
-        },
-        "contraction_volume_trend": {
-          "declining": false,
-          "contraction_volumes": [
-            3741528,
-            8178300
-          ]
-        }
-      },
-      "pivot_proximity": {
-        "score": 30,
-        "distance_from_pivot_pct": -11.78,
-        "entry_price": 228.72,
-        "pivot_price": 228.72,
-        "stop_loss_price": 162.54,
-        "take_profit_price": 361.08,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": 19.44,
-        "trade_status": "EARLY (10-15% below)",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 100,
-        "rs_rank_estimate": 99,
-        "weighted_rs": 95.49,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 16.69,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 23.75
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 113.02,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 118.04
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 168.13,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 164.16
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 154.92,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 147.75
-          }
-        ],
-        "error": null,
-        "rs_percentile": 99
-      },
-      "entry_ready": false
-    },
-    {
-      "symbol": "RL",
-      "company_name": "Ralph Lauren Corporation",
-      "sector": "Consumer Discretionary",
-      "price": 400.7099914550781,
-      "market_cap": 0,
-      "composite_score": 59.8,
-      "quality_rating": "Weak VCP",
-      "rating": "Weak VCP",
-      "rating_description": "Some VCP characteristics but incomplete",
-      "guidance": "Monitor only - pattern needs more development",
-      "valid_vcp": false,
-      "execution_state": "Pre-breakout",
-      "execution_state_reasons": [
-        "-4.3% below pivot (forming pattern)"
+        "+12.5% above pivot (> 10%)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
-      "state_cap_applied": false,
-      "cap_reason": null,
-      "sma200_distance_pct": 8.3,
-      "distance_from_pivot_pct": -4.28,
+      "state_cap_applied": true,
+      "cap_reason": "State cap from Overextended: Developing VCP \u2192 Weak VCP",
+      "sma200_distance_pct": 24.9,
+      "distance_from_pivot_pct": 12.46,
       "weakest_component": "Contraction Quality",
       "weakest_score": 30,
       "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 100,
+      "strongest_score": 95,
       "trend_template": {
-        "score": 100,
+        "score": 95,
         "raw_score": 100,
         "passed": true,
-        "extended_penalty": 0,
+        "extended_penalty": -5,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 6.58,
-        "sma200_distance_pct": 8.34,
+        "sma50_distance_pct": 9.9,
+        "sma200_distance_pct": 24.89,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $400.71 vs SMA150 $373.60 / SMA200 $369.85"
+            "detail": "Price $458.30 vs SMA150 $383.86 / SMA200 $366.97"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $373.60 vs SMA200 $369.85"
+            "detail": "SMA150 $383.86 vs SMA200 $366.97"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $369.85 vs 22d ago $366.36"
+            "detail": "SMA200 today $366.97 vs 22d ago $354.42"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $400.71 vs SMA50 $375.99"
+            "detail": "Price $458.30 vs SMA50 $417.03"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "26.3% above 52w low $317.23 (need >= 25%)"
+            "detail": "63.0% above 52w low $281.16 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "5.0% below 52w high $421.60 (need <= 25%)"
+            "detail": "4.4% below 52w high $479.53 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
-            "detail": "RS Rank: 80 (need > 70)"
+            "detail": "RS Rank: 90 (need > 70)"
           }
         },
-        "sma50": 375.99,
-        "sma150": 373.6,
-        "sma200": 369.85,
+        "sma50": 417.03,
+        "sma150": 383.86,
+        "sma200": 366.97,
         "error": null
       },
       "vcp_pattern": {
@@ -1823,130 +1464,129 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 5,
-            "high_price": 421.6,
-            "high_date": "2026-06-15",
-            "low_idx": 10,
-            "low_price": 398.22,
-            "low_date": "2026-06-23",
-            "depth_pct": 5.55,
-            "duration_days": 5
+            "high_idx": 60,
+            "high_price": 427.46,
+            "high_date": "2026-09-03",
+            "low_idx": 78,
+            "low_price": 386.23,
+            "low_date": "2026-09-30",
+            "depth_pct": 9.65,
+            "duration_days": 18
           },
           {
             "label": "T2",
-            "high_idx": 13,
-            "high_price": 418.63,
-            "high_date": "2026-06-26",
-            "low_idx": 24,
-            "low_price": 367.0,
-            "low_date": "2026-07-14",
-            "depth_pct": 12.33,
-            "duration_days": 11
+            "high_idx": 83,
+            "high_price": 407.52,
+            "high_date": "2026-10-07",
+            "low_idx": 88,
+            "low_price": 389.76,
+            "low_date": "2026-10-14",
+            "depth_pct": 4.36,
+            "duration_days": 5
           }
         ],
         "num_contractions": 2,
-        "pivot_price": 418.63,
-        "pattern_duration_days": 19,
+        "pivot_price": 407.52,
+        "pattern_duration_days": 28,
         "validation": {
           "valid": false,
           "issues": [
-            "T1 depth too shallow (5.5%, need >= 10.0%)",
-            "T2 (12.3%) does not contract vs T1 (5.5%), ratio=2.22 (need <= 0.7)"
+            "T1 depth too shallow (9.7%, need >= 10.0%)"
           ],
           "contraction_ratios": [
-            2.222
+            0.452
           ],
-          "t1_depth": 5.55
+          "t1_depth": 9.65
         },
-        "atr_value": 13.57,
-        "atr_compression_ratio": 1.219,
+        "atr_value": 11.77,
+        "atr_compression_ratio": 1.085,
         "wide_and_loose": false,
-        "right_side_range_ratio": 3.843,
+        "right_side_range_ratio": 3.385,
         "error": null
       },
       "volume_pattern": {
         "score": 50,
-        "dry_up_ratio": 0.979,
-        "avg_volume_50d": 598123,
-        "avg_volume_recent_10d": 585440,
+        "dry_up_ratio": 0.882,
+        "avg_volume_50d": 512354,
+        "avg_volume_recent_10d": 451670,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
-        "up_volume_days_20d": 7,
-        "down_volume_days_20d": 4,
-        "net_accumulation": 3,
+        "up_volume_days_20d": 6,
+        "down_volume_days_20d": 1,
+        "net_accumulation": 5,
         "error": null,
         "zone_analysis": {
-          "zone_a_avg_volume": 688425,
-          "zone_a_ratio": 1.151,
-          "zone_b_avg_volume": 585440,
-          "zone_b_ratio": 0.979,
-          "zone_c_volume": null,
-          "zone_c_ratio": null
+          "zone_a_avg_volume": 498300,
+          "zone_a_ratio": 0.973,
+          "zone_b_avg_volume": 451670,
+          "zone_b_ratio": 0.882,
+          "zone_c_volume": 146800,
+          "zone_c_ratio": 0.287
         },
         "contraction_volume_trend": {
-          "declining": true,
+          "declining": false,
           "contraction_volumes": [
-            835700,
-            688425
+            473057,
+            498300
           ]
         }
       },
       "pivot_proximity": {
-        "score": 75,
-        "distance_from_pivot_pct": -4.28,
-        "entry_price": 418.63,
-        "pivot_price": 418.63,
-        "stop_loss_price": 363.33,
-        "take_profit_price": 529.23,
+        "score": 35,
+        "distance_from_pivot_pct": 12.46,
+        "entry_price": 407.52,
+        "pivot_price": 407.52,
+        "stop_loss_price": 385.86,
+        "take_profit_price": 450.84,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 9.33,
-        "trade_status": "NEAR PIVOT (2-5% below)",
+        "risk_pct": 15.81,
+        "trade_status": "EXTENDED - Very high chase risk",
         "error": null
       },
       "relative_strength": {
-        "score": 40,
-        "rs_rank_estimate": 80,
-        "weighted_rs": 12.81,
+        "score": 90,
+        "rs_rank_estimate": 90,
+        "weighted_rs": 29.93,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 13.87,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 20.93
+            "stock_return_pct": 12.36,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 17.69
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 8.08,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 13.1
+            "stock_return_pct": 26.67,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 30.39
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 5.77,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 1.8
+            "stock_return_pct": 40.97,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 34.8
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 14.5,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 7.32
+            "stock_return_pct": 56.96,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 49.07
           }
         ],
         "error": null,
-        "rs_percentile": 19
+        "rs_percentile": 89
       },
       "entry_ready": false
     },
     {
-      "symbol": "AIZ",
-      "company_name": "Assurant",
-      "sector": "Financials",
-      "price": 325.7300109863281,
+      "symbol": "SWKS",
+      "company_name": "Skyworks Solutions",
+      "sector": "Information Technology",
+      "price": 86.66000366210938,
       "market_cap": 0,
       "composite_score": 59.5,
       "quality_rating": "Weak VCP",
@@ -1956,14 +1596,186 @@
       "valid_vcp": false,
       "execution_state": "Pre-breakout",
       "execution_state_reasons": [
-        "-0.4% below pivot (forming pattern)"
+        "-7.1% below pivot (forming pattern)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 24.5,
-      "distance_from_pivot_pct": -0.39,
+      "sma200_distance_pct": 23.9,
+      "distance_from_pivot_pct": -7.06,
+      "weakest_component": "Contraction Quality",
+      "weakest_score": 0,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 100,
+      "trend_template": {
+        "score": 100,
+        "raw_score": 100,
+        "passed": true,
+        "extended_penalty": 0,
+        "sma200_penalty": 0,
+        "sma50_distance_pct": 3.5,
+        "sma200_distance_pct": 23.85,
+        "criteria_passed": 7,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $86.66 vs SMA150 $74.21 / SMA200 $69.97"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $74.21 vs SMA200 $69.97"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $69.97 vs 22d ago $67.22"
+          },
+          "c4_price_above_sma50": {
+            "passed": true,
+            "detail": "Price $86.66 vs SMA50 $83.73"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "66.9% above 52w low $51.93 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "7.1% below 52w high $93.24 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 95 (need > 70)"
+          }
+        },
+        "sma50": 83.73,
+        "sma150": 74.21,
+        "sma200": 69.97,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 0,
+        "valid_vcp": false,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 109,
+            "high_price": 93.24,
+            "high_date": "2026-11-12",
+            "low_idx": 115,
+            "low_price": 73.4,
+            "low_date": "2026-11-20",
+            "depth_pct": 21.28,
+            "duration_days": 6
+          }
+        ],
+        "num_contractions": 1,
+        "pivot_price": 93.24,
+        "atr_value": 4.7986,
+        "atr_compression_ratio": 1.165,
+        "wide_and_loose": false,
+        "right_side_range_ratio": null,
+        "error": "Fewer than 2 contractions found"
+      },
+      "volume_pattern": {
+        "score": 60,
+        "dry_up_ratio": 0.595,
+        "avg_volume_50d": 5586376,
+        "avg_volume_recent_10d": 3322930,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 0,
+        "down_volume_days_20d": 2,
+        "net_accumulation": -2,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 3414885,
+          "zone_a_ratio": 0.611,
+          "zone_b_avg_volume": 3322930,
+          "zone_b_ratio": 0.595,
+          "zone_c_volume": null,
+          "zone_c_ratio": null
+        },
+        "contraction_volume_trend": {
+          "declining": false,
+          "contraction_volumes": [
+            3414885
+          ]
+        }
+      },
+      "pivot_proximity": {
+        "score": 60,
+        "distance_from_pivot_pct": -7.06,
+        "entry_price": 93.24,
+        "pivot_price": 93.24,
+        "stop_loss_price": 72.67,
+        "take_profit_price": 134.38,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": 16.14,
+        "trade_status": "APPROACHING (5-8% below)",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 90,
+        "rs_rank_estimate": 95,
+        "weighted_rs": 31.4,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 31.72,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 37.06
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 11.32,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 15.04
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 45.45,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 39.28
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 36.45,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 28.55
+          }
+        ],
+        "error": null,
+        "rs_percentile": 91
+      },
+      "entry_ready": false
+    },
+    {
+      "symbol": "AIZ",
+      "company_name": "Assurant",
+      "sector": "Financials",
+      "price": 328.17999267578125,
+      "market_cap": 0,
+      "composite_score": 59.5,
+      "quality_rating": "Weak VCP",
+      "rating": "Weak VCP",
+      "rating_description": "Some VCP characteristics but incomplete",
+      "guidance": "Monitor only - pattern needs more development",
+      "valid_vcp": false,
+      "execution_state": "Early-post-breakout",
+      "execution_state_reasons": [
+        "+0.4% above pivot (volume unconfirmed)"
+      ],
+      "pattern_type": "VCP-adjacent",
+      "wide_and_loose": false,
+      "state_cap_applied": false,
+      "cap_reason": null,
+      "sma200_distance_pct": 25.2,
+      "distance_from_pivot_pct": 0.36,
       "weakest_component": "Contraction Quality",
       "weakest_score": 0,
       "strongest_component": "Trend Template (Stage 2)",
@@ -1974,43 +1786,43 @@
         "passed": true,
         "extended_penalty": -10,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 12.24,
-        "sma200_distance_pct": 24.53,
+        "sma50_distance_pct": 12.74,
+        "sma200_distance_pct": 25.2,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $325.73 vs SMA150 $274.98 / SMA200 $261.56"
+            "detail": "Price $328.18 vs SMA150 $275.64 / SMA200 $262.12"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $274.98 vs SMA200 $261.56"
+            "detail": "SMA150 $275.64 vs SMA200 $262.12"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $261.56 vs 22d ago $253.48"
+            "detail": "SMA200 today $262.12 vs 22d ago $253.72"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $325.73 vs SMA50 $290.20"
+            "detail": "Price $328.18 vs SMA50 $291.08"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "55.2% above 52w low $209.86 (need >= 25%)"
+            "detail": "56.4% above 52w low $209.86 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "0.6% below 52w high $327.73 (need <= 25%)"
+            "detail": "0.2% below 52w high $329.00 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
-            "detail": "RS Rank: 95 (need > 70)"
+            "detail": "RS Rank: 90 (need > 70)"
           }
         },
-        "sma50": 290.2,
-        "sma150": 274.98,
-        "sma200": 261.56,
+        "sma50": 291.08,
+        "sma150": 275.64,
+        "sma200": 262.12,
         "error": null
       },
       "vcp_pattern": {
@@ -2019,17 +1831,17 @@
         "contractions": [],
         "num_contractions": 0,
         "pivot_price": 326.989990234375,
-        "atr_value": 5.8621,
-        "atr_compression_ratio": 0.83,
+        "atr_value": 5.4964,
+        "atr_compression_ratio": 0.804,
         "wide_and_loose": false,
         "right_side_range_ratio": null,
         "error": "Fewer than 2 contractions found"
       },
       "volume_pattern": {
         "score": 50,
-        "dry_up_ratio": 0.85,
-        "avg_volume_50d": 396122,
-        "avg_volume_recent_10d": 336620,
+        "dry_up_ratio": 0.854,
+        "avg_volume_50d": 390054,
+        "avg_volume_recent_10d": 333100,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
         "up_volume_days_20d": 7,
@@ -2039,52 +1851,52 @@
       },
       "pivot_proximity": {
         "score": 90,
-        "distance_from_pivot_pct": -0.39,
+        "distance_from_pivot_pct": 0.36,
         "entry_price": 326.99,
         "pivot_price": 326.99,
         "stop_loss_price": null,
         "take_profit_price": null,
         "reward_risk_ratio": 2.0,
         "risk_pct": null,
-        "trade_status": "AT PIVOT (within 2%)",
+        "trade_status": "ABOVE PIVOT (within 3%)",
         "error": null
       },
       "relative_strength": {
         "score": 90,
-        "rs_rank_estimate": 95,
-        "weighted_rs": 30.8,
+        "rs_rank_estimate": 90,
+        "weighted_rs": 29.75,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 14.13,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 21.18
+            "stock_return_pct": 14.89,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 20.22
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 31.66,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 36.68
+            "stock_return_pct": 31.87,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 35.59
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 41.97,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 37.99
+            "stock_return_pct": 42.94,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 36.77
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 44.12,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 36.94
+            "stock_return_pct": 43.83,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 35.94
           }
         ],
         "error": null,
-        "rs_percentile": 89
+        "rs_percentile": 88
       },
       "entry_ready": false
     },
@@ -2092,7 +1904,7 @@
       "symbol": "ALLE",
       "company_name": "Allegion",
       "sector": "Industrials",
-      "price": 192.1999969482422,
+      "price": 191.77000427246094,
       "market_cap": 0,
       "composite_score": 59.2,
       "quality_rating": "Weak VCP",
@@ -2102,14 +1914,14 @@
       "valid_vcp": false,
       "execution_state": "Overextended",
       "execution_state_reasons": [
-        "+15.3% above pivot (> 10%)"
+        "+15.1% above pivot (> 10%)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 26.2,
-      "distance_from_pivot_pct": 15.35,
+      "sma200_distance_pct": 25.8,
+      "distance_from_pivot_pct": 15.09,
       "weakest_component": "Contraction Quality",
       "weakest_score": 30,
       "strongest_component": "Trend Template (Stage 2)",
@@ -2120,43 +1932,43 @@
         "passed": true,
         "extended_penalty": -10,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 12.84,
-        "sma200_distance_pct": 26.16,
+        "sma50_distance_pct": 12.09,
+        "sma200_distance_pct": 25.83,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $192.20 vs SMA150 $152.87 / SMA200 $152.34"
+            "detail": "Price $191.77 vs SMA150 $153.18 / SMA200 $152.40"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $152.87 vs SMA200 $152.34"
+            "detail": "SMA150 $153.18 vs SMA200 $152.40"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $152.34 vs 22d ago $150.07"
+            "detail": "SMA200 today $152.40 vs 22d ago $150.16"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $192.20 vs SMA50 $170.33"
+            "detail": "Price $191.77 vs SMA50 $171.09"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "53.8% above 52w low $125.00 (need >= 25%)"
+            "detail": "53.4% above 52w low $125.00 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "1.6% below 52w high $195.42 (need <= 25%)"
+            "detail": "1.9% below 52w high $195.42 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
             "detail": "RS Rank: 90 (need > 70)"
           }
         },
-        "sma50": 170.33,
-        "sma150": 152.87,
-        "sma200": 152.34,
+        "sma50": 171.09,
+        "sma150": 153.18,
+        "sma200": 152.4,
         "error": null
       },
       "vcp_pattern": {
@@ -2165,10 +1977,10 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 42,
+            "high_idx": 41,
             "high_price": 170.87,
             "high_date": "2026-08-07",
-            "low_idx": 49,
+            "low_idx": 48,
             "low_price": 159.82,
             "low_date": "2026-08-18",
             "depth_pct": 6.47,
@@ -2176,10 +1988,10 @@
           },
           {
             "label": "T2",
-            "high_idx": 50,
+            "high_idx": 49,
             "high_price": 166.63,
             "high_date": "2026-08-19",
-            "low_idx": 60,
+            "low_idx": 59,
             "low_price": 151.23,
             "low_date": "2026-09-02",
             "depth_pct": 9.24,
@@ -2200,30 +2012,30 @@
           ],
           "t1_depth": 6.47
         },
-        "atr_value": 4.385,
-        "atr_compression_ratio": 1.057,
+        "atr_value": 4.2829,
+        "atr_compression_ratio": 1.027,
         "wide_and_loose": false,
-        "right_side_range_ratio": 2.854,
+        "right_side_range_ratio": 2.488,
         "error": null
       },
       "volume_pattern": {
         "score": 60,
-        "dry_up_ratio": 0.669,
-        "avg_volume_50d": 1071923,
-        "avg_volume_recent_10d": 717130,
+        "dry_up_ratio": 0.686,
+        "avg_volume_50d": 1060206,
+        "avg_volume_recent_10d": 727590,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
-        "up_volume_days_20d": 3,
+        "up_volume_days_20d": 2,
         "down_volume_days_20d": 3,
-        "net_accumulation": 0,
+        "net_accumulation": -1,
         "error": null,
         "zone_analysis": {
           "zone_a_avg_volume": 1654000,
-          "zone_a_ratio": 1.543,
-          "zone_b_avg_volume": 717130,
-          "zone_b_ratio": 0.669,
-          "zone_c_volume": 735179,
-          "zone_c_ratio": 0.686
+          "zone_a_ratio": 1.56,
+          "zone_b_avg_volume": 727590,
+          "zone_b_ratio": 0.686,
+          "zone_c_volume": 418300,
+          "zone_c_ratio": 0.395
         },
         "contraction_volume_trend": {
           "declining": false,
@@ -2235,206 +2047,253 @@
       },
       "pivot_proximity": {
         "score": 35,
-        "distance_from_pivot_pct": 15.35,
+        "distance_from_pivot_pct": 15.09,
         "entry_price": 166.63,
         "pivot_price": 166.63,
         "stop_loss_price": 149.72,
         "take_profit_price": 200.45,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 22.1,
+        "risk_pct": 21.93,
         "trade_status": "EXTENDED - Very high chase risk",
         "error": null
       },
       "relative_strength": {
         "score": 80,
         "rs_rank_estimate": 90,
-        "weighted_rs": 26.64,
+        "weighted_rs": 25.15,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 20.34,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 27.39
+            "stock_return_pct": 21.77,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 27.11
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 46.3,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 51.33
+            "stock_return_pct": 47.44,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 51.16
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 19.82,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 15.84
+            "stock_return_pct": 19.0,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 12.83
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 18.43,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 11.26
+            "stock_return_pct": 15.46,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 7.57
           }
         ],
         "error": null,
-        "rs_percentile": 80
+        "rs_percentile": 81
       },
       "entry_ready": false
     },
     {
-      "symbol": "EG",
-      "company_name": "Everest Group",
-      "sector": "Financials",
-      "price": 433.6400146484375,
+      "symbol": "EOG",
+      "company_name": "EOG Resources",
+      "sector": "Energy",
+      "price": 148.6999969482422,
       "market_cap": 0,
-      "composite_score": 59.2,
+      "composite_score": 59.0,
       "quality_rating": "Weak VCP",
-      "rating": "Weak VCP",
-      "rating_description": "Some VCP characteristics but incomplete",
-      "guidance": "Monitor only - pattern needs more development",
-      "valid_vcp": false,
-      "execution_state": "Early-post-breakout",
+      "rating": "No VCP",
+      "rating_description": "Does not qualify as a VCP setup",
+      "guidance": "Not actionable as VCP",
+      "valid_vcp": true,
+      "execution_state": "Damaged",
       "execution_state_reasons": [
-        "+0.2% above pivot (volume unconfirmed)"
+        "Price $148.70 below SMA50 $150.47"
       ],
-      "pattern_type": "VCP-adjacent",
+      "pattern_type": "Damaged",
       "wide_and_loose": false,
-      "state_cap_applied": false,
-      "cap_reason": null,
-      "sma200_distance_pct": 19.8,
-      "distance_from_pivot_pct": 0.24,
-      "weakest_component": "Contraction Quality",
-      "weakest_score": 0,
+      "state_cap_applied": true,
+      "cap_reason": "State cap from Damaged: Weak VCP \u2192 No VCP",
+      "sma200_distance_pct": 5.5,
+      "distance_from_pivot_pct": -6.12,
+      "weakest_component": "Volume Pattern",
+      "weakest_score": 30,
       "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 95,
+      "strongest_score": 85.8,
       "trend_template": {
-        "score": 95,
-        "raw_score": 100,
+        "score": 85.8,
+        "raw_score": 85.8,
         "passed": true,
-        "extended_penalty": -5,
+        "extended_penalty": 0,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 9.8,
-        "sma200_distance_pct": 19.77,
-        "criteria_passed": 7,
+        "sma50_distance_pct": -1.18,
+        "sma200_distance_pct": 5.53,
+        "criteria_passed": 6,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $433.64 vs SMA150 $371.81 / SMA200 $362.07"
+            "detail": "Price $148.70 vs SMA150 $143.48 / SMA200 $140.90"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $371.81 vs SMA200 $362.07"
+            "detail": "SMA150 $143.48 vs SMA200 $140.90"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $362.07 vs 22d ago $352.03"
+            "detail": "SMA200 today $140.90 vs 22d ago $136.24"
           },
           "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $433.64 vs SMA50 $394.92"
+            "passed": false,
+            "detail": "Price $148.70 vs SMA50 $150.47"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "41.7% above 52w low $306.09 (need >= 25%)"
+            "detail": "46.4% above 52w low $101.59 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "0.9% below 52w high $437.77 (need <= 25%)"
+            "detail": "10.4% below 52w high $165.93 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
+            "detail": "RS Rank: 80 (need > 70)"
           }
         },
-        "sma50": 394.92,
-        "sma150": 371.81,
-        "sma200": 362.07,
+        "sma50": 150.47,
+        "sma150": 143.48,
+        "sma200": 140.9,
         "error": null
       },
       "vcp_pattern": {
-        "score": 0,
-        "valid_vcp": false,
-        "contractions": [],
-        "num_contractions": 0,
-        "pivot_price": 432.6199951171875,
-        "atr_value": 8.9391,
-        "atr_compression_ratio": 1.004,
+        "score": 60,
+        "valid_vcp": true,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 100,
+            "high_price": 165.93,
+            "high_date": "2026-10-30",
+            "low_idx": 105,
+            "low_price": 144.14,
+            "low_date": "2026-11-06",
+            "depth_pct": 13.13,
+            "duration_days": 5
+          },
+          {
+            "label": "T2",
+            "high_idx": 110,
+            "high_price": 158.4,
+            "high_date": "2026-11-13",
+            "low_idx": 116,
+            "low_price": 144.83,
+            "low_date": "2026-11-23",
+            "depth_pct": 8.57,
+            "duration_days": 6
+          }
+        ],
+        "num_contractions": 2,
+        "pivot_price": 158.4,
+        "pattern_duration_days": 16,
+        "validation": {
+          "valid": true,
+          "issues": [],
+          "contraction_ratios": [
+            0.653
+          ],
+          "t1_depth": 13.13
+        },
+        "atr_value": 3.9879,
+        "atr_compression_ratio": 0.976,
         "wide_and_loose": false,
-        "right_side_range_ratio": null,
-        "error": "Fewer than 2 contractions found"
-      },
-      "volume_pattern": {
-        "score": 50,
-        "dry_up_ratio": 0.895,
-        "avg_volume_50d": 435480,
-        "avg_volume_recent_10d": 389570,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 30,
-        "up_volume_days_20d": 6,
-        "down_volume_days_20d": 1,
-        "net_accumulation": 5,
+        "right_side_range_ratio": 3.639,
         "error": null
       },
+      "volume_pattern": {
+        "score": 30,
+        "dry_up_ratio": 1.166,
+        "avg_volume_50d": 3283356,
+        "avg_volume_recent_10d": 3828680,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 5,
+        "down_volume_days_20d": 5,
+        "net_accumulation": 0,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 3570828,
+          "zone_a_ratio": 1.088,
+          "zone_b_avg_volume": 3828680,
+          "zone_b_ratio": 1.166,
+          "zone_c_volume": null,
+          "zone_c_ratio": null
+        },
+        "contraction_volume_trend": {
+          "declining": true,
+          "contraction_volumes": [
+            3959633,
+            3570828
+          ]
+        }
+      },
       "pivot_proximity": {
-        "score": 90,
-        "distance_from_pivot_pct": 0.24,
-        "entry_price": 432.62,
-        "pivot_price": 432.62,
-        "stop_loss_price": null,
-        "take_profit_price": null,
+        "score": 60,
+        "distance_from_pivot_pct": -6.12,
+        "entry_price": 158.4,
+        "pivot_price": 158.4,
+        "stop_loss_price": 143.38,
+        "take_profit_price": 188.44,
         "reward_risk_ratio": 2.0,
-        "risk_pct": null,
-        "trade_status": "ABOVE PIVOT (within 3%)",
+        "risk_pct": 3.58,
+        "trade_status": "APPROACHING (5-8% below)",
         "error": null
       },
       "relative_strength": {
-        "score": 80,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 27.2,
+        "score": 50,
+        "rs_rank_estimate": 80,
+        "weighted_rs": 16.02,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 14.82,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 21.88
+            "stock_return_pct": 3.73,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 9.07
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 30.13,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 35.15
+            "stock_return_pct": 11.49,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 15.21
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 28.36,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 24.39
+            "stock_return_pct": 19.84,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 13.67
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 39.89,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 32.72
+            "stock_return_pct": 40.99,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 33.09
           }
         ],
         "error": null,
-        "rs_percentile": 82
+        "rs_percentile": 43
       },
       "entry_ready": false
     },
     {
-      "symbol": "BIIB",
-      "company_name": "Biogen",
-      "sector": "Health Care",
-      "price": 261.44000244140625,
+      "symbol": "ADP",
+      "company_name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "price": 319.42999267578125,
       "market_cap": 0,
       "composite_score": 58.8,
       "quality_rating": "Weak VCP",
@@ -2444,14 +2303,14 @@
       "valid_vcp": false,
       "execution_state": "Early-post-breakout",
       "execution_state_reasons": [
-        "+0.2% above pivot (volume unconfirmed)"
+        "+1.0% above pivot (volume unconfirmed)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 25.8,
-      "distance_from_pivot_pct": 0.17,
+      "sma200_distance_pct": 29.8,
+      "distance_from_pivot_pct": 1.04,
       "weakest_component": "Contraction Quality",
       "weakest_score": 0,
       "strongest_component": "Trend Template (Stage 2)",
@@ -2462,43 +2321,43 @@
         "passed": true,
         "extended_penalty": -5,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 9.12,
-        "sma200_distance_pct": 25.76,
+        "sma50_distance_pct": 10.89,
+        "sma200_distance_pct": 29.76,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $261.44 vs SMA150 $215.31 / SMA200 $207.89"
+            "detail": "Price $319.43 vs SMA150 $259.07 / SMA200 $246.18"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $215.31 vs SMA200 $207.89"
+            "detail": "SMA150 $259.07 vs SMA200 $246.18"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $207.89 vs 22d ago $199.78"
+            "detail": "SMA200 today $246.18 vs 22d ago $239.94"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $261.44 vs SMA50 $239.58"
+            "detail": "Price $319.43 vs SMA50 $288.06"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "63.0% above 52w low $160.36 (need >= 25%)"
+            "detail": "69.8% above 52w low $188.16 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "3.1% below 52w high $269.89 (need <= 25%)"
+            "detail": "0.2% below 52w high $319.92 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
-            "detail": "RS Rank: 95 (need > 70)"
+            "detail": "RS Rank: 90 (need > 70)"
           }
         },
-        "sma50": 239.58,
-        "sma150": 215.31,
-        "sma200": 207.89,
+        "sma50": 288.06,
+        "sma150": 259.07,
+        "sma200": 246.18,
         "error": null
       },
       "vcp_pattern": {
@@ -2507,108 +2366,108 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 107,
-            "high_price": 261.0,
-            "high_date": "2026-11-09",
-            "low_idx": 115,
-            "low_price": 243.58,
-            "low_date": "2026-11-19",
-            "depth_pct": 6.67,
-            "duration_days": 8
+            "high_idx": 111,
+            "high_price": 316.14,
+            "high_date": "2026-11-16",
+            "low_idx": 116,
+            "low_price": 298.62,
+            "low_date": "2026-11-23",
+            "depth_pct": 5.54,
+            "duration_days": 5
           }
         ],
         "num_contractions": 1,
-        "pivot_price": 261.0,
-        "atr_value": 7.8475,
-        "atr_compression_ratio": 1.017,
+        "pivot_price": 316.14,
+        "atr_value": 6.0021,
+        "atr_compression_ratio": 0.918,
         "wide_and_loose": false,
         "right_side_range_ratio": null,
         "error": "Fewer than 2 contractions found"
       },
       "volume_pattern": {
         "score": 40,
-        "dry_up_ratio": 0.881,
-        "avg_volume_50d": 1247246,
-        "avg_volume_recent_10d": 1098450,
+        "dry_up_ratio": 0.965,
+        "avg_volume_50d": 2202728,
+        "avg_volume_recent_10d": 2125440,
         "breakout_volume_detected": false,
-        "breakout_volume_score": 30,
-        "up_volume_days_20d": 4,
-        "down_volume_days_20d": 2,
-        "net_accumulation": 2,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 8,
+        "down_volume_days_20d": 5,
+        "net_accumulation": 3,
         "error": null,
         "zone_analysis": {
-          "zone_a_avg_volume": 1004111,
-          "zone_a_ratio": 0.805,
-          "zone_b_avg_volume": 1098450,
-          "zone_b_ratio": 0.881,
-          "zone_c_volume": 1258403,
-          "zone_c_ratio": 1.009
+          "zone_a_avg_volume": 2255983,
+          "zone_a_ratio": 1.024,
+          "zone_b_avg_volume": 2125440,
+          "zone_b_ratio": 0.965,
+          "zone_c_volume": 929200,
+          "zone_c_ratio": 0.422
         },
         "contraction_volume_trend": {
           "declining": false,
           "contraction_volumes": [
-            1004111
+            2255983
           ]
         }
       },
       "pivot_proximity": {
         "score": 90,
-        "distance_from_pivot_pct": 0.17,
-        "entry_price": 261.0,
-        "pivot_price": 261.0,
-        "stop_loss_price": 241.14,
-        "take_profit_price": 300.72,
+        "distance_from_pivot_pct": 1.04,
+        "entry_price": 316.14,
+        "pivot_price": 316.14,
+        "stop_loss_price": 295.63,
+        "take_profit_price": 357.16,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 7.76,
+        "risk_pct": 7.45,
         "trade_status": "ABOVE PIVOT (within 3%)",
         "error": null
       },
       "relative_strength": {
         "score": 90,
-        "rs_rank_estimate": 95,
-        "weighted_rs": 32.82,
+        "rs_rank_estimate": 90,
+        "weighted_rs": 28.04,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 18.03,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 25.09
+            "stock_return_pct": 11.11,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 16.45
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 33.12,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 38.15
+            "stock_return_pct": 43.99,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 47.71
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 39.05,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 35.07
+            "stock_return_pct": 49.02,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 42.85
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 47.86,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 40.68
+            "stock_return_pct": 24.63,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 16.73
           }
         ],
         "error": null,
-        "rs_percentile": 92
+        "rs_percentile": 87
       },
       "entry_ready": false
     },
     {
-      "symbol": "AMGN",
-      "company_name": "Amgen",
-      "sector": "Health Care",
-      "price": 469.239990234375,
+      "symbol": "FDS",
+      "company_name": "FactSet",
+      "sector": "Financials",
+      "price": 323.1199951171875,
       "market_cap": 0,
-      "composite_score": 58.5,
+      "composite_score": 58.8,
       "quality_rating": "Weak VCP",
       "rating": "Weak VCP",
       "rating_description": "Some VCP characteristics but incomplete",
@@ -2616,14 +2475,14 @@
       "valid_vcp": false,
       "execution_state": "Pre-breakout",
       "execution_state_reasons": [
-        "-1.1% below pivot (forming pattern)"
+        "-4.7% below pivot (forming pattern)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 22.0,
-      "distance_from_pivot_pct": -1.09,
+      "sma200_distance_pct": 25.5,
+      "distance_from_pivot_pct": -4.68,
       "weakest_component": "Contraction Quality",
       "weakest_score": 0,
       "strongest_component": "Trend Template (Stage 2)",
@@ -2634,43 +2493,43 @@
         "passed": true,
         "extended_penalty": 0,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 7.72,
-        "sma200_distance_pct": 21.96,
+        "sma50_distance_pct": 5.74,
+        "sma200_distance_pct": 25.47,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $469.24 vs SMA150 $392.47 / SMA200 $384.74"
+            "detail": "Price $323.12 vs SMA150 $271.91 / SMA200 $257.53"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $392.47 vs SMA200 $384.74"
+            "detail": "SMA150 $271.91 vs SMA200 $257.53"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $384.74 vs 22d ago $372.18"
+            "detail": "SMA200 today $257.53 vs 22d ago $249.92"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $469.24 vs SMA50 $435.62"
+            "detail": "Price $323.12 vs SMA50 $305.58"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "50.2% above 52w low $312.39 (need >= 25%)"
+            "detail": "74.7% above 52w low $185.00 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "3.0% below 52w high $483.99 (need <= 25%)"
+            "detail": "7.1% below 52w high $348.00 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
             "detail": "RS Rank: 90 (need > 70)"
           }
         },
-        "sma50": 435.62,
-        "sma150": 392.47,
-        "sma200": 384.74,
+        "sma50": 305.58,
+        "sma150": 271.91,
+        "sma200": 257.53,
         "error": null
       },
       "vcp_pattern": {
@@ -2678,30 +2537,556 @@
         "valid_vcp": false,
         "contractions": [],
         "num_contractions": 0,
-        "pivot_price": 474.3999938964844,
-        "atr_value": 12.33,
-        "atr_compression_ratio": 1.079,
+        "pivot_price": 338.989990234375,
+        "atr_value": 9.6986,
+        "atr_compression_ratio": 0.812,
+        "wide_and_loose": false,
+        "right_side_range_ratio": null,
+        "error": "Fewer than 2 contractions found"
+      },
+      "volume_pattern": {
+        "score": 60,
+        "dry_up_ratio": 0.61,
+        "avg_volume_50d": 696058,
+        "avg_volume_recent_10d": 424450,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 3,
+        "down_volume_days_20d": 2,
+        "net_accumulation": 1,
+        "error": null
+      },
+      "pivot_proximity": {
+        "score": 75,
+        "distance_from_pivot_pct": -4.68,
+        "entry_price": 338.99,
+        "pivot_price": 338.99,
+        "stop_loss_price": null,
+        "take_profit_price": null,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": null,
+        "trade_status": "NEAR PIVOT (2-5% below)",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 70,
+        "rs_rank_estimate": 90,
+        "weighted_rs": 21.21,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 4.58,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 9.91
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 31.63,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 35.36
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 49.03,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 42.86
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 15.93,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 8.03
+          }
+        ],
+        "error": null,
+        "rs_percentile": 67
+      },
+      "entry_ready": false
+    },
+    {
+      "symbol": "BIIB",
+      "company_name": "Biogen",
+      "sector": "Health Care",
+      "price": 264.20001220703125,
+      "market_cap": 0,
+      "composite_score": 58.8,
+      "quality_rating": "Weak VCP",
+      "rating": "Weak VCP",
+      "rating_description": "Some VCP characteristics but incomplete",
+      "guidance": "Monitor only - pattern needs more development",
+      "valid_vcp": false,
+      "execution_state": "Early-post-breakout",
+      "execution_state_reasons": [
+        "+1.2% above pivot (volume unconfirmed)"
+      ],
+      "pattern_type": "VCP-adjacent",
+      "wide_and_loose": false,
+      "state_cap_applied": false,
+      "cap_reason": null,
+      "sma200_distance_pct": 26.9,
+      "distance_from_pivot_pct": 1.23,
+      "weakest_component": "Contraction Quality",
+      "weakest_score": 0,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 95,
+      "trend_template": {
+        "score": 95,
+        "raw_score": 100,
+        "passed": true,
+        "extended_penalty": -5,
+        "sma200_penalty": 0,
+        "sma50_distance_pct": 9.86,
+        "sma200_distance_pct": 26.86,
+        "criteria_passed": 7,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $264.20 vs SMA150 $215.84 / SMA200 $208.26"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $215.84 vs SMA200 $208.26"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $208.26 vs 22d ago $200.11"
+          },
+          "c4_price_above_sma50": {
+            "passed": true,
+            "detail": "Price $264.20 vs SMA50 $240.48"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "64.8% above 52w low $160.36 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "2.1% below 52w high $269.89 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 95 (need > 70)"
+          }
+        },
+        "sma50": 240.48,
+        "sma150": 215.84,
+        "sma200": 208.26,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 0,
+        "valid_vcp": false,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 106,
+            "high_price": 261.0,
+            "high_date": "2026-11-09",
+            "low_idx": 114,
+            "low_price": 243.58,
+            "low_date": "2026-11-19",
+            "depth_pct": 6.67,
+            "duration_days": 8
+          }
+        ],
+        "num_contractions": 1,
+        "pivot_price": 261.0,
+        "atr_value": 7.5129,
+        "atr_compression_ratio": 1.024,
         "wide_and_loose": false,
         "right_side_range_ratio": null,
         "error": "Fewer than 2 contractions found"
       },
       "volume_pattern": {
         "score": 40,
-        "dry_up_ratio": 0.946,
-        "avg_volume_50d": 2927673,
-        "avg_volume_recent_10d": 2769460,
+        "dry_up_ratio": 0.897,
+        "avg_volume_50d": 1240046,
+        "avg_volume_recent_10d": 1112780,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
-        "up_volume_days_20d": 5,
+        "up_volume_days_20d": 4,
+        "down_volume_days_20d": 2,
+        "net_accumulation": 2,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 1004111,
+          "zone_a_ratio": 0.81,
+          "zone_b_avg_volume": 1112780,
+          "zone_b_ratio": 0.897,
+          "zone_c_volume": 476400,
+          "zone_c_ratio": 0.384
+        },
+        "contraction_volume_trend": {
+          "declining": false,
+          "contraction_volumes": [
+            1004111
+          ]
+        }
+      },
+      "pivot_proximity": {
+        "score": 90,
+        "distance_from_pivot_pct": 1.23,
+        "entry_price": 261.0,
+        "pivot_price": 261.0,
+        "stop_loss_price": 241.14,
+        "take_profit_price": 300.72,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": 8.73,
+        "trade_status": "ABOVE PIVOT (within 3%)",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 90,
+        "rs_rank_estimate": 95,
+        "weighted_rs": 31.98,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 20.92,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 26.25
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 34.8,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 38.52
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 37.73,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 31.56
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 45.2,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 37.3
+          }
+        ],
+        "error": null,
+        "rs_percentile": 92
+      },
+      "entry_ready": false
+    },
+    {
+      "symbol": "EW",
+      "company_name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "price": 106.0,
+      "market_cap": 0,
+      "composite_score": 58.2,
+      "quality_rating": "Weak VCP",
+      "rating": "Weak VCP",
+      "rating_description": "Some VCP characteristics but incomplete",
+      "guidance": "Monitor only - pattern needs more development",
+      "valid_vcp": false,
+      "execution_state": "Overextended",
+      "execution_state_reasons": [
+        "+14.0% above pivot (> 10%)"
+      ],
+      "pattern_type": "VCP-adjacent",
+      "wide_and_loose": false,
+      "state_cap_applied": false,
+      "cap_reason": null,
+      "sma200_distance_pct": 21.2,
+      "distance_from_pivot_pct": 14.04,
+      "weakest_component": "Pivot Proximity",
+      "weakest_score": 35,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 90,
+      "trend_template": {
+        "score": 90,
+        "raw_score": 100,
+        "passed": true,
+        "extended_penalty": -10,
+        "sma200_penalty": 0,
+        "sma50_distance_pct": 13.11,
+        "sma200_distance_pct": 21.16,
+        "criteria_passed": 7,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $106.00 vs SMA150 $89.45 / SMA200 $87.49"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $89.45 vs SMA200 $87.49"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $87.49 vs 22d ago $85.29"
+          },
+          "c4_price_above_sma50": {
+            "passed": true,
+            "detail": "Price $106.00 vs SMA50 $93.71"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "42.0% above 52w low $74.66 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "1.9% below 52w high $108.00 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 90 (need > 70)"
+          }
+        },
+        "sma50": 93.71,
+        "sma150": 89.45,
+        "sma200": 87.49,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 40,
+        "valid_vcp": false,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 18,
+            "high_price": 96.29,
+            "high_date": "2026-07-07",
+            "low_idx": 32,
+            "low_price": 81.16,
+            "low_date": "2026-07-27",
+            "depth_pct": 15.71,
+            "duration_days": 14
+          },
+          {
+            "label": "T2",
+            "high_idx": 43,
+            "high_price": 93.91,
+            "high_date": "2026-08-11",
+            "low_idx": 51,
+            "low_price": 88.79,
+            "low_date": "2026-08-21",
+            "depth_pct": 5.45,
+            "duration_days": 8
+          },
+          {
+            "label": "T3",
+            "high_idx": 58,
+            "high_price": 92.95,
+            "high_date": "2026-09-01",
+            "low_idx": 65,
+            "low_price": 83.81,
+            "low_date": "2026-09-11",
+            "depth_pct": 9.83,
+            "duration_days": 7
+          }
+        ],
+        "num_contractions": 3,
+        "pivot_price": 92.95,
+        "pattern_duration_days": 47,
+        "validation": {
+          "valid": false,
+          "issues": [
+            "T3 (9.8%) does not contract vs T2 (5.5%), ratio=1.80 (need <= 0.7)"
+          ],
+          "contraction_ratios": [
+            0.347,
+            1.804
+          ],
+          "t1_depth": 15.71
+        },
+        "atr_value": 2.6786,
+        "atr_compression_ratio": 1.061,
+        "wide_and_loose": false,
+        "right_side_range_ratio": 3.762,
+        "error": null
+      },
+      "volume_pattern": {
+        "score": 50,
+        "dry_up_ratio": 0.918,
+        "avg_volume_50d": 4157730,
+        "avg_volume_recent_10d": 3817650,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 7,
         "down_volume_days_20d": 4,
+        "net_accumulation": 3,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 2755075,
+          "zone_a_ratio": 0.663,
+          "zone_b_avg_volume": 3817650,
+          "zone_b_ratio": 0.918,
+          "zone_c_volume": 1686200,
+          "zone_c_ratio": 0.406
+        },
+        "contraction_volume_trend": {
+          "declining": true,
+          "contraction_volumes": [
+            5525733,
+            2779777,
+            2755075
+          ]
+        }
+      },
+      "pivot_proximity": {
+        "score": 35,
+        "distance_from_pivot_pct": 14.04,
+        "entry_price": 92.95,
+        "pivot_price": 92.95,
+        "stop_loss_price": 82.97,
+        "take_profit_price": 112.91,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": 21.73,
+        "trade_status": "EXTENDED - Very high chase risk",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 70,
+        "rs_rank_estimate": 90,
+        "weighted_rs": 20.52,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 17.5,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 22.84
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 22.59,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 26.31
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 22.59,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 16.42
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 22.09,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 14.2
+          }
+        ],
+        "error": null,
+        "rs_percentile": 62
+      },
+      "entry_ready": false
+    },
+    {
+      "symbol": "WRB",
+      "company_name": "W. R. Berkley Corporation",
+      "sector": "Financials",
+      "price": 79.30999755859375,
+      "market_cap": 0,
+      "composite_score": 58.0,
+      "quality_rating": "Weak VCP",
+      "rating": "Weak VCP",
+      "rating_description": "Some VCP characteristics but incomplete",
+      "guidance": "Monitor only - pattern needs more development",
+      "valid_vcp": false,
+      "execution_state": "Pre-breakout",
+      "execution_state_reasons": [
+        "-0.5% below pivot (forming pattern)"
+      ],
+      "pattern_type": "VCP-adjacent",
+      "wide_and_loose": false,
+      "state_cap_applied": false,
+      "cap_reason": null,
+      "sma200_distance_pct": 13.3,
+      "distance_from_pivot_pct": -0.49,
+      "weakest_component": "Contraction Quality",
+      "weakest_score": 0,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 100,
+      "trend_template": {
+        "score": 100,
+        "raw_score": 100,
+        "passed": true,
+        "extended_penalty": 0,
+        "sma200_penalty": 0,
+        "sma50_distance_pct": 7.9,
+        "sma200_distance_pct": 13.25,
+        "criteria_passed": 7,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $79.31 vs SMA150 $70.68 / SMA200 $70.03"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $70.68 vs SMA200 $70.03"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $70.03 vs 22d ago $69.15"
+          },
+          "c4_price_above_sma50": {
+            "passed": true,
+            "detail": "Price $79.31 vs SMA50 $73.50"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "26.1% above 52w low $62.87 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "0.6% below 52w high $79.78 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 80 (need > 70)"
+          }
+        },
+        "sma50": 73.5,
+        "sma150": 70.68,
+        "sma200": 70.03,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 0,
+        "valid_vcp": false,
+        "contractions": [],
+        "num_contractions": 0,
+        "pivot_price": 79.69999694824219,
+        "atr_value": 1.4336,
+        "atr_compression_ratio": 0.951,
+        "wide_and_loose": false,
+        "right_side_range_ratio": null,
+        "error": "Fewer than 2 contractions found"
+      },
+      "volume_pattern": {
+        "score": 60,
+        "dry_up_ratio": 0.618,
+        "avg_volume_50d": 2484112,
+        "avg_volume_recent_10d": 1534230,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 1,
+        "down_volume_days_20d": 0,
         "net_accumulation": 1,
         "error": null
       },
       "pivot_proximity": {
         "score": 90,
-        "distance_from_pivot_pct": -1.09,
-        "entry_price": 474.4,
-        "pivot_price": 474.4,
+        "distance_from_pivot_pct": -0.49,
+        "entry_price": 79.7,
+        "pivot_price": 79.7,
         "stop_loss_price": null,
         "take_profit_price": null,
         "reward_risk_ratio": 2.0,
@@ -2710,41 +3095,213 @@
         "error": null
       },
       "relative_strength": {
-        "score": 80,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 25.25,
+        "score": 50,
+        "rs_rank_estimate": 80,
+        "weighted_rs": 13.86,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 7.38,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 14.43
+            "stock_return_pct": 15.88,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 21.22
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 39.46,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 44.48
+            "stock_return_pct": 24.82,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 28.54
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 23.7,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 19.73
+            "stock_return_pct": 10.61,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 4.44
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 40.36,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 33.19
+            "stock_return_pct": 1.78,
+            "sp500_return_pct": 7.9,
+            "relative_pct": -6.11
           }
         ],
         "error": null,
-        "rs_percentile": 75
+        "rs_percentile": 31
+      },
+      "entry_ready": false
+    },
+    {
+      "symbol": "CDW",
+      "company_name": "CDW Corporation",
+      "sector": "Information Technology",
+      "price": 179.10000610351562,
+      "market_cap": 0,
+      "composite_score": 57.5,
+      "quality_rating": "Weak VCP",
+      "rating": "Weak VCP",
+      "rating_description": "Some VCP characteristics but incomplete",
+      "guidance": "Monitor only - pattern needs more development",
+      "valid_vcp": false,
+      "execution_state": "Early-post-breakout",
+      "execution_state_reasons": [
+        "+2.2% above pivot (volume unconfirmed)"
+      ],
+      "pattern_type": "VCP-adjacent",
+      "wide_and_loose": false,
+      "state_cap_applied": false,
+      "cap_reason": null,
+      "sma200_distance_pct": 31.3,
+      "distance_from_pivot_pct": 2.23,
+      "weakest_component": "Contraction Quality",
+      "weakest_score": 0,
+      "strongest_component": "Trend Template (Stage 2)",
+      "strongest_score": 90,
+      "trend_template": {
+        "score": 90,
+        "raw_score": 100,
+        "passed": true,
+        "extended_penalty": -10,
+        "sma200_penalty": 0,
+        "sma50_distance_pct": 16.13,
+        "sma200_distance_pct": 31.29,
+        "criteria_passed": 7,
+        "criteria_total": 7,
+        "criteria": {
+          "c1_price_above_sma150_200": {
+            "passed": true,
+            "detail": "Price $179.10 vs SMA150 $140.32 / SMA200 $136.41"
+          },
+          "c2_sma150_above_sma200": {
+            "passed": true,
+            "detail": "SMA150 $140.32 vs SMA200 $136.41"
+          },
+          "c3_sma200_trending_up": {
+            "passed": true,
+            "detail": "SMA200 today $136.41 vs 22d ago $132.73"
+          },
+          "c4_price_above_sma50": {
+            "passed": true,
+            "detail": "Price $179.10 vs SMA50 $154.22"
+          },
+          "c5_25pct_above_52w_low": {
+            "passed": true,
+            "detail": "84.4% above 52w low $97.12 (need >= 25%)"
+          },
+          "c6_within_25pct_52w_high": {
+            "passed": true,
+            "detail": "0.7% below 52w high $180.43 (need <= 25%)"
+          },
+          "c7_rs_rank_above_70": {
+            "passed": true,
+            "detail": "RS Rank: 95 (need > 70)"
+          }
+        },
+        "sma50": 154.22,
+        "sma150": 140.32,
+        "sma200": 136.41,
+        "error": null
+      },
+      "vcp_pattern": {
+        "score": 0,
+        "valid_vcp": false,
+        "contractions": [
+          {
+            "label": "T1",
+            "high_idx": 108,
+            "high_price": 175.19,
+            "high_date": "2026-11-11",
+            "low_idx": 118,
+            "low_price": 158.28,
+            "low_date": "2026-11-25",
+            "depth_pct": 9.65,
+            "duration_days": 10
+          }
+        ],
+        "num_contractions": 1,
+        "pivot_price": 175.19,
+        "atr_value": 8.0307,
+        "atr_compression_ratio": 1.167,
+        "wide_and_loose": false,
+        "right_side_range_ratio": null,
+        "error": "Fewer than 2 contractions found"
+      },
+      "volume_pattern": {
+        "score": 40,
+        "dry_up_ratio": 0.84,
+        "avg_volume_50d": 1550440,
+        "avg_volume_recent_10d": 1301890,
+        "breakout_volume_detected": false,
+        "breakout_volume_score": 0,
+        "up_volume_days_20d": 2,
+        "down_volume_days_20d": 4,
+        "net_accumulation": -2,
+        "error": null,
+        "zone_analysis": {
+          "zone_a_avg_volume": 1324354,
+          "zone_a_ratio": 0.854,
+          "zone_b_avg_volume": 1301890,
+          "zone_b_ratio": 0.84,
+          "zone_c_volume": 708800,
+          "zone_c_ratio": 0.457
+        },
+        "contraction_volume_trend": {
+          "declining": false,
+          "contraction_volumes": [
+            1324354
+          ]
+        }
+      },
+      "pivot_proximity": {
+        "score": 90,
+        "distance_from_pivot_pct": 2.23,
+        "entry_price": 175.19,
+        "pivot_price": 175.19,
+        "stop_loss_price": 156.7,
+        "take_profit_price": 212.17,
+        "reward_risk_ratio": 2.0,
+        "risk_pct": 12.51,
+        "trade_status": "ABOVE PIVOT (within 3%)",
+        "error": null
+      },
+      "relative_strength": {
+        "score": 90,
+        "rs_rank_estimate": 95,
+        "weighted_rs": 31.34,
+        "period_details": [
+          {
+            "period_days": 63,
+            "weight": 0.4,
+            "stock_return_pct": 21.27,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 26.6
+          },
+          {
+            "period_days": 126,
+            "weight": 0.2,
+            "stock_return_pct": 42.77,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 46.49
+          },
+          {
+            "period_days": 189,
+            "weight": 0.2,
+            "stock_return_pct": 46.04,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 39.87
+          },
+          {
+            "period_days": 252,
+            "weight": 0.2,
+            "stock_return_pct": 25.04,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 17.15
+          }
+        ],
+        "error": null,
+        "rs_percentile": 90
       },
       "entry_ready": false
     },
@@ -2752,7 +3309,7 @@
       "symbol": "CAH",
       "company_name": "Cardinal Health",
       "sector": "Health Care",
-      "price": 282.9100036621094,
+      "price": 282.8599853515625,
       "market_cap": 0,
       "composite_score": 57.5,
       "quality_rating": "Weak VCP",
@@ -2768,8 +3325,8 @@
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 24.4,
-      "distance_from_pivot_pct": -0.66,
+      "sma200_distance_pct": 24.2,
+      "distance_from_pivot_pct": -0.68,
       "weakest_component": "Contraction Quality",
       "weakest_score": 0,
       "strongest_component": "Trend Template (Stage 2)",
@@ -2780,26 +3337,26 @@
         "passed": true,
         "extended_penalty": -10,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 12.87,
-        "sma200_distance_pct": 24.4,
+        "sma50_distance_pct": 12.35,
+        "sma200_distance_pct": 24.22,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $282.91 vs SMA150 $231.20 / SMA200 $227.42"
+            "detail": "Price $282.86 vs SMA150 $231.75 / SMA200 $227.71"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $231.20 vs SMA200 $227.42"
+            "detail": "SMA150 $231.75 vs SMA200 $227.71"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $227.42 vs 22d ago $221.32"
+            "detail": "SMA200 today $227.71 vs 22d ago $221.54"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $282.91 vs SMA50 $250.64"
+            "detail": "Price $282.86 vs SMA50 $251.77"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
@@ -2814,9 +3371,9 @@
             "detail": "RS Rank: 90 (need > 70)"
           }
         },
-        "sma50": 250.64,
-        "sma150": 231.2,
-        "sma200": 227.42,
+        "sma50": 251.77,
+        "sma150": 231.75,
+        "sma200": 227.71,
         "error": null
       },
       "vcp_pattern": {
@@ -2825,10 +3382,10 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 112,
+            "high_idx": 111,
             "high_price": 284.79,
             "high_date": "2026-11-16",
-            "low_idx": 118,
+            "low_idx": 117,
             "low_price": 269.3,
             "low_date": "2026-11-24",
             "depth_pct": 5.44,
@@ -2837,17 +3394,17 @@
         ],
         "num_contractions": 1,
         "pivot_price": 284.79,
-        "atr_value": 5.8332,
-        "atr_compression_ratio": 0.945,
+        "atr_value": 5.3571,
+        "atr_compression_ratio": 0.932,
         "wide_and_loose": false,
         "right_side_range_ratio": null,
         "error": "Fewer than 2 contractions found"
       },
       "volume_pattern": {
         "score": 40,
-        "dry_up_ratio": 0.909,
-        "avg_volume_50d": 1823577,
-        "avg_volume_recent_10d": 1657880,
+        "dry_up_ratio": 0.948,
+        "avg_volume_50d": 1790274,
+        "avg_volume_recent_10d": 1697340,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
         "up_volume_days_20d": 6,
@@ -2856,9 +3413,9 @@
         "error": null,
         "zone_analysis": {
           "zone_a_avg_volume": 1863085,
-          "zone_a_ratio": 1.022,
-          "zone_b_avg_volume": 1657880,
-          "zone_b_ratio": 0.909,
+          "zone_a_ratio": 1.041,
+          "zone_b_avg_volume": 1697340,
+          "zone_b_ratio": 0.948,
           "zone_c_volume": null,
           "zone_c_ratio": null
         },
@@ -2871,52 +3428,52 @@
       },
       "pivot_proximity": {
         "score": 90,
-        "distance_from_pivot_pct": -0.66,
+        "distance_from_pivot_pct": -0.68,
         "entry_price": 284.79,
         "pivot_price": 284.79,
         "stop_loss_price": 266.61,
         "take_profit_price": 321.15,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 5.76,
+        "risk_pct": 5.74,
         "trade_status": "AT PIVOT (within 2%)",
         "error": null
       },
       "relative_strength": {
         "score": 90,
         "rs_rank_estimate": 90,
-        "weighted_rs": 29.74,
+        "weighted_rs": 28.2,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 20.32,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 27.38
+            "stock_return_pct": 20.6,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 25.93
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 41.56,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 46.58
+            "stock_return_pct": 43.73,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 47.45
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 24.56,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 20.58
+            "stock_return_pct": 23.4,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 17.23
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 33.95,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 26.78
+            "stock_return_pct": 32.34,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 24.45
           }
         ],
         "error": null,
-        "rs_percentile": 88
+        "rs_percentile": 87
       },
       "entry_ready": false
     },
@@ -2924,7 +3481,7 @@
       "symbol": "CTAS",
       "company_name": "Cintas",
       "sector": "Industrials",
-      "price": 227.64999389648438,
+      "price": 228.5800018310547,
       "market_cap": 0,
       "composite_score": 57.5,
       "quality_rating": "Weak VCP",
@@ -2934,14 +3491,14 @@
       "valid_vcp": false,
       "execution_state": "Pre-breakout",
       "execution_state_reasons": [
-        "-1.2% below pivot (forming pattern)"
+        "-0.8% below pivot (forming pattern)"
       ],
       "pattern_type": "VCP-adjacent",
       "wide_and_loose": false,
       "state_cap_applied": false,
       "cap_reason": null,
-      "sma200_distance_pct": 17.9,
-      "distance_from_pivot_pct": -1.22,
+      "sma200_distance_pct": 18.3,
+      "distance_from_pivot_pct": -0.82,
       "weakest_component": "Contraction Quality",
       "weakest_score": 0,
       "strongest_component": "Trend Template (Stage 2)",
@@ -2952,43 +3509,43 @@
         "passed": true,
         "extended_penalty": 0,
         "sma200_penalty": 0,
-        "sma50_distance_pct": 7.07,
-        "sma200_distance_pct": 17.92,
+        "sma50_distance_pct": 7.2,
+        "sma200_distance_pct": 18.32,
         "criteria_passed": 7,
         "criteria_total": 7,
         "criteria": {
           "c1_price_above_sma150_200": {
             "passed": true,
-            "detail": "Price $227.65 vs SMA150 $195.33 / SMA200 $193.05"
+            "detail": "Price $228.58 vs SMA150 $195.68 / SMA200 $193.19"
           },
           "c2_sma150_above_sma200": {
             "passed": true,
-            "detail": "SMA150 $195.33 vs SMA200 $193.05"
+            "detail": "SMA150 $195.68 vs SMA200 $193.19"
           },
           "c3_sma200_trending_up": {
             "passed": true,
-            "detail": "SMA200 today $193.05 vs 22d ago $189.79"
+            "detail": "SMA200 today $193.19 vs 22d ago $189.90"
           },
           "c4_price_above_sma50": {
             "passed": true,
-            "detail": "Price $227.65 vs SMA50 $212.62"
+            "detail": "Price $228.58 vs SMA50 $213.23"
           },
           "c5_25pct_above_52w_low": {
             "passed": true,
-            "detail": "41.3% above 52w low $161.16 (need >= 25%)"
+            "detail": "41.8% above 52w low $161.16 (need >= 25%)"
           },
           "c6_within_25pct_52w_high": {
             "passed": true,
-            "detail": "2.5% below 52w high $233.46 (need <= 25%)"
+            "detail": "2.1% below 52w high $233.46 (need <= 25%)"
           },
           "c7_rs_rank_above_70": {
             "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
+            "detail": "RS Rank: 80 (need > 70)"
           }
         },
-        "sma50": 212.62,
-        "sma150": 195.33,
-        "sma200": 193.05,
+        "sma50": 213.23,
+        "sma150": 195.68,
+        "sma200": 193.19,
         "error": null
       },
       "vcp_pattern": {
@@ -2997,10 +3554,10 @@
         "contractions": [
           {
             "label": "T1",
-            "high_idx": 110,
+            "high_idx": 109,
             "high_price": 230.47,
             "high_date": "2026-11-12",
-            "low_idx": 115,
+            "low_idx": 114,
             "low_price": 216.75,
             "low_date": "2026-11-19",
             "depth_pct": 5.95,
@@ -3009,17 +3566,17 @@
         ],
         "num_contractions": 1,
         "pivot_price": 230.47,
-        "atr_value": 4.7504,
-        "atr_compression_ratio": 1.0,
+        "atr_value": 4.5064,
+        "atr_compression_ratio": 1.033,
         "wide_and_loose": false,
         "right_side_range_ratio": null,
         "error": "Fewer than 2 contractions found"
       },
       "volume_pattern": {
         "score": 50,
-        "dry_up_ratio": 0.908,
-        "avg_volume_50d": 2004100,
-        "avg_volume_recent_10d": 1820440,
+        "dry_up_ratio": 0.941,
+        "avg_volume_50d": 1988702,
+        "avg_volume_recent_10d": 1871110,
         "breakout_volume_detected": false,
         "breakout_volume_score": 0,
         "up_volume_days_20d": 6,
@@ -3028,9 +3585,9 @@
         "error": null,
         "zone_analysis": {
           "zone_a_avg_volume": 1439700,
-          "zone_a_ratio": 0.718,
-          "zone_b_avg_volume": 1820440,
-          "zone_b_ratio": 0.908,
+          "zone_a_ratio": 0.724,
+          "zone_b_avg_volume": 1871110,
+          "zone_b_ratio": 0.941,
           "zone_c_volume": null,
           "zone_c_ratio": null
         },
@@ -3043,513 +3600,75 @@
       },
       "pivot_proximity": {
         "score": 90,
-        "distance_from_pivot_pct": -1.22,
+        "distance_from_pivot_pct": -0.82,
         "entry_price": 230.47,
         "pivot_price": 230.47,
         "stop_loss_price": 214.58,
         "take_profit_price": 262.25,
         "reward_risk_ratio": 2.0,
-        "risk_pct": 5.74,
+        "risk_pct": 6.12,
         "trade_status": "AT PIVOT (within 2%)",
         "error": null
       },
       "relative_strength": {
         "score": 60,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 20.47,
+        "rs_rank_estimate": 80,
+        "weighted_rs": 19.16,
         "period_details": [
           {
             "period_days": 63,
             "weight": 0.4,
-            "stock_return_pct": 11.51,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 18.57
+            "stock_return_pct": 11.95,
+            "sp500_return_pct": -5.33,
+            "relative_pct": 17.28
           },
           {
             "period_days": 126,
             "weight": 0.2,
-            "stock_return_pct": 31.54,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 36.57
+            "stock_return_pct": 33.47,
+            "sp500_return_pct": -3.72,
+            "relative_pct": 37.19
           },
           {
             "period_days": 189,
             "weight": 0.2,
-            "stock_return_pct": 14.81,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 10.84
+            "stock_return_pct": 13.65,
+            "sp500_return_pct": 6.17,
+            "relative_pct": 7.48
           },
           {
             "period_days": 252,
             "weight": 0.2,
-            "stock_return_pct": 24.97,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 17.8
+            "stock_return_pct": 24.45,
+            "sp500_return_pct": 7.9,
+            "relative_pct": 16.56
           }
         ],
         "error": null,
         "rs_percentile": 57
       },
       "entry_ready": false
-    },
-    {
-      "symbol": "DGX",
-      "company_name": "Quest Diagnostics",
-      "sector": "Health Care",
-      "price": 265.6400146484375,
-      "market_cap": 0,
-      "composite_score": 57.2,
-      "quality_rating": "Weak VCP",
-      "rating": "Weak VCP",
-      "rating_description": "Some VCP characteristics but incomplete",
-      "guidance": "Monitor only - pattern needs more development",
-      "valid_vcp": false,
-      "execution_state": "Early-post-breakout",
-      "execution_state_reasons": [
-        "+0.9% above pivot (volume unconfirmed)"
-      ],
-      "pattern_type": "VCP-adjacent",
-      "wide_and_loose": false,
-      "state_cap_applied": false,
-      "cap_reason": null,
-      "sma200_distance_pct": 21.6,
-      "distance_from_pivot_pct": 0.93,
-      "weakest_component": "Contraction Quality",
-      "weakest_score": 0,
-      "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 95,
-      "trend_template": {
-        "score": 95,
-        "raw_score": 100,
-        "passed": true,
-        "extended_penalty": -5,
-        "sma200_penalty": 0,
-        "sma50_distance_pct": 8.44,
-        "sma200_distance_pct": 21.56,
-        "criteria_passed": 7,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $265.64 vs SMA150 $224.53 / SMA200 $218.52"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $224.53 vs SMA200 $218.52"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $218.52 vs 22d ago $210.77"
-          },
-          "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $265.64 vs SMA50 $244.97"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "55.2% above 52w low $171.18 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "1.0% below 52w high $268.37 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
-          }
-        },
-        "sma50": 244.97,
-        "sma150": 224.53,
-        "sma200": 218.52,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 0,
-        "valid_vcp": false,
-        "contractions": [],
-        "num_contractions": 0,
-        "pivot_price": 263.19000244140625,
-        "atr_value": 5.1969,
-        "atr_compression_ratio": 0.863,
-        "wide_and_loose": false,
-        "right_side_range_ratio": null,
-        "error": "Fewer than 2 contractions found"
-      },
-      "volume_pattern": {
-        "score": 40,
-        "dry_up_ratio": 0.912,
-        "avg_volume_50d": 1060295,
-        "avg_volume_recent_10d": 966820,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 1,
-        "down_volume_days_20d": 3,
-        "net_accumulation": -2,
-        "error": null
-      },
-      "pivot_proximity": {
-        "score": 90,
-        "distance_from_pivot_pct": 0.93,
-        "entry_price": 263.19,
-        "pivot_price": 263.19,
-        "stop_loss_price": null,
-        "take_profit_price": null,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": null,
-        "trade_status": "ABOVE PIVOT (within 3%)",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 80,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 25.16,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 8.6,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 15.65
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 35.39,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 40.41
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 25.84,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 21.86
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 39.39,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 32.21
-          }
-        ],
-        "error": null,
-        "rs_percentile": 75
-      },
-      "entry_ready": false
-    },
-    {
-      "symbol": "V",
-      "company_name": "Visa Inc.",
-      "sector": "Financials",
-      "price": 424.3900146484375,
-      "market_cap": 0,
-      "composite_score": 57.0,
-      "quality_rating": "Weak VCP",
-      "rating": "Weak VCP",
-      "rating_description": "Some VCP characteristics but incomplete",
-      "guidance": "Monitor only - pattern needs more development",
-      "valid_vcp": false,
-      "execution_state": "Pre-breakout",
-      "execution_state_reasons": [
-        "-1.5% below pivot (forming pattern)"
-      ],
-      "pattern_type": "VCP-adjacent",
-      "wide_and_loose": false,
-      "state_cap_applied": false,
-      "cap_reason": null,
-      "sma200_distance_pct": 21.1,
-      "distance_from_pivot_pct": -1.53,
-      "weakest_component": "Contraction Quality",
-      "weakest_score": 0,
-      "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 100,
-      "trend_template": {
-        "score": 100,
-        "raw_score": 100,
-        "passed": true,
-        "extended_penalty": 0,
-        "sma200_penalty": 0,
-        "sma50_distance_pct": 6.84,
-        "sma200_distance_pct": 21.09,
-        "criteria_passed": 7,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $424.39 vs SMA150 $363.73 / SMA200 $350.49"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $363.73 vs SMA200 $350.49"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $350.49 vs 22d ago $340.82"
-          },
-          "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $424.39 vs SMA50 $397.21"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "44.4% above 52w low $293.89 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "4.0% below 52w high $442.23 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
-          }
-        },
-        "sma50": 397.21,
-        "sma150": 363.73,
-        "sma200": 350.49,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 0,
-        "valid_vcp": false,
-        "contractions": [],
-        "num_contractions": 0,
-        "pivot_price": 430.989990234375,
-        "atr_value": 9.2018,
-        "atr_compression_ratio": 1.152,
-        "wide_and_loose": false,
-        "right_side_range_ratio": null,
-        "error": "Fewer than 2 contractions found"
-      },
-      "volume_pattern": {
-        "score": 40,
-        "dry_up_ratio": 0.977,
-        "avg_volume_50d": 6823564,
-        "avg_volume_recent_10d": 6664730,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 7,
-        "down_volume_days_20d": 4,
-        "net_accumulation": 3,
-        "error": null
-      },
-      "pivot_proximity": {
-        "score": 90,
-        "distance_from_pivot_pct": -1.53,
-        "entry_price": 430.99,
-        "pivot_price": 430.99,
-        "stop_loss_price": null,
-        "take_profit_price": null,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": null,
-        "trade_status": "AT PIVOT (within 2%)",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 70,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 25.01,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 11.78,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 18.84
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 30.6,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 35.62
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 34.0,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 30.03
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 28.88,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 21.7
-          }
-        ],
-        "error": null,
-        "rs_percentile": 73
-      },
-      "entry_ready": false
-    },
-    {
-      "symbol": "MA",
-      "company_name": "Mastercard",
-      "sector": "Financials",
-      "price": 659.969970703125,
-      "market_cap": 0,
-      "composite_score": 57.0,
-      "quality_rating": "Weak VCP",
-      "rating": "Weak VCP",
-      "rating_description": "Some VCP characteristics but incomplete",
-      "guidance": "Monitor only - pattern needs more development",
-      "valid_vcp": false,
-      "execution_state": "Pre-breakout",
-      "execution_state_reasons": [
-        "-1.2% below pivot (forming pattern)"
-      ],
-      "pattern_type": "VCP-adjacent",
-      "wide_and_loose": false,
-      "state_cap_applied": false,
-      "cap_reason": null,
-      "sma200_distance_pct": 20.9,
-      "distance_from_pivot_pct": -1.25,
-      "weakest_component": "Contraction Quality",
-      "weakest_score": 0,
-      "strongest_component": "Trend Template (Stage 2)",
-      "strongest_score": 100,
-      "trend_template": {
-        "score": 100,
-        "raw_score": 100,
-        "passed": true,
-        "extended_penalty": 0,
-        "sma200_penalty": 0,
-        "sma50_distance_pct": 7.91,
-        "sma200_distance_pct": 20.89,
-        "criteria_passed": 7,
-        "criteria_total": 7,
-        "criteria": {
-          "c1_price_above_sma150_200": {
-            "passed": true,
-            "detail": "Price $659.97 vs SMA150 $558.21 / SMA200 $545.91"
-          },
-          "c2_sma150_above_sma200": {
-            "passed": true,
-            "detail": "SMA150 $558.21 vs SMA200 $545.91"
-          },
-          "c3_sma200_trending_up": {
-            "passed": true,
-            "detail": "SMA200 today $545.91 vs 22d ago $534.43"
-          },
-          "c4_price_above_sma50": {
-            "passed": true,
-            "detail": "Price $659.97 vs SMA50 $611.62"
-          },
-          "c5_25pct_above_52w_low": {
-            "passed": true,
-            "detail": "42.1% above 52w low $464.52 (need >= 25%)"
-          },
-          "c6_within_25pct_52w_high": {
-            "passed": true,
-            "detail": "3.2% below 52w high $681.99 (need <= 25%)"
-          },
-          "c7_rs_rank_above_70": {
-            "passed": true,
-            "detail": "RS Rank: 90 (need > 70)"
-          }
-        },
-        "sma50": 611.62,
-        "sma150": 558.21,
-        "sma200": 545.91,
-        "error": null
-      },
-      "vcp_pattern": {
-        "score": 0,
-        "valid_vcp": false,
-        "contractions": [],
-        "num_contractions": 0,
-        "pivot_price": 668.3099975585938,
-        "atr_value": 14.6961,
-        "atr_compression_ratio": 1.148,
-        "wide_and_loose": false,
-        "right_side_range_ratio": null,
-        "error": "Fewer than 2 contractions found"
-      },
-      "volume_pattern": {
-        "score": 40,
-        "dry_up_ratio": 0.878,
-        "avg_volume_50d": 3166331,
-        "avg_volume_recent_10d": 2781590,
-        "breakout_volume_detected": false,
-        "breakout_volume_score": 0,
-        "up_volume_days_20d": 6,
-        "down_volume_days_20d": 6,
-        "net_accumulation": 0,
-        "error": null
-      },
-      "pivot_proximity": {
-        "score": 90,
-        "distance_from_pivot_pct": -1.25,
-        "entry_price": 668.31,
-        "pivot_price": 668.31,
-        "stop_loss_price": null,
-        "take_profit_price": null,
-        "reward_risk_ratio": 2.0,
-        "risk_pct": null,
-        "trade_status": "AT PIVOT (within 2%)",
-        "error": null
-      },
-      "relative_strength": {
-        "score": 70,
-        "rs_rank_estimate": 90,
-        "weighted_rs": 23.13,
-        "period_details": [
-          {
-            "period_days": 63,
-            "weight": 0.4,
-            "stock_return_pct": 11.53,
-            "sp500_return_pct": -7.05,
-            "relative_pct": 18.59
-          },
-          {
-            "period_days": 126,
-            "weight": 0.2,
-            "stock_return_pct": 33.66,
-            "sp500_return_pct": -5.02,
-            "relative_pct": 38.69
-          },
-          {
-            "period_days": 189,
-            "weight": 0.2,
-            "stock_return_pct": 28.21,
-            "sp500_return_pct": 3.98,
-            "relative_pct": 24.23
-          },
-          {
-            "period_days": 252,
-            "weight": 0.2,
-            "stock_return_pct": 22.71,
-            "sp500_return_pct": 7.17,
-            "relative_pct": 15.53
-          }
-        ],
-        "error": null,
-        "rs_percentile": 69
-      },
-      "entry_ready": false
     }
   ],
   "summary": {
-    "total": 154,
+    "total": 156,
     "textbook": 0,
     "strong": 0,
     "good": 0,
-    "developing": 6,
-    "weak": 148
+    "developing": 5,
+    "weak": 151
   },
   "sector_distribution": {
-    "Financials": 29,
     "Health Care": 36,
+    "Financials": 30,
     "Industrials": 22,
     "Information Technology": 13,
-    "Consumer Discretionary": 11,
+    "Energy": 7,
     "Consumer Staples": 16,
+    "Consumer Discretionary": 11,
     "Real Estate": 7,
     "Communication Services": 3,
-    "Materials": 8,
-    "Utilities": 2,
-    "Energy": 7
+    "Materials": 9,
+    "Utilities": 2
   }
 }
