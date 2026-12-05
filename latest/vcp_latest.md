@@ -1,5 +1,5 @@
 # VCP Screener Report - Minervini Volatility Contraction Pattern
-**Generated:** 2026-12-03 17:39:51
+**Generated:** 2026-12-05 22:34:22
 **Universe:** S&P 500 (503 stocks)
 
 ---
@@ -9,11 +9,11 @@
 | Stage | Count |
 |-------|-------|
 | Universe | 503 |
-| Pre-filter passed | 291 |
-| Trend Template passed | 166 |
-| VCP candidates | 164 |
+| Pre-filter passed | 289 |
+| Trend Template passed | 170 |
+| VCP candidates | 169 |
 
-**Showing top 20 of 164 candidates** (sorted by composite score)
+**Showing top 20 of 169 candidates** (sorted by composite score)
 
 ---
 
@@ -21,109 +21,69 @@
 
 | # | Symbol | Quality | State | Type | Price | Pivot Dist | Entry | Stop | Target |
 |---|--------|---------|-------|------|-------|------------|-------|------|--------|
-| 1 | HUM | 71 (Good VCP) | Early-post-breakout | Post-breakout | $433.72 | +3.3% | $419.97 | $365.44 | $529.03 |
-| 2 | GEN | 64 (Developing VCP) | Early-post-breakout | Post-breakout | $31.27 | +0.2% | $31.20 | $28.59 | $36.42 |
-| 3 | RVTY | 64 (Developing VCP) | Pre-breakout | VCP-adjacent | $155.26 | -1.1% | $156.91 | — | — |
-| 4 | URI | 64 (Developing VCP) | Pre-breakout | VCP-adjacent | $1165.46 | -0.3% | $1168.95 | $960.50 | $1585.85 |
-| 5 | NDSN | 63 (Developing VCP) | Early-post-breakout | VCP-adjacent | $339.86 | +0.5% | $338.18 | $315.49 | $383.56 |
-| 6 | EMR | 63 (Developing VCP) | Early-post-breakout | Post-breakout | $172.15 | +4.2% | $165.24 | $152.97 | $189.78 |
-| 7 | EOG | 62 (Developing VCP)★ | Damaged | Damaged | $151.29 | -4.5% | $158.40 | $143.38 | $188.44 |
-| 8 | BIIB | 61 (Developing VCP)★ | Overextended | VCP-adjacent | $299.82 | +14.9% | $261.00 | $241.14 | $300.72 |
-| 9 | FDX | 61 (Developing VCP) | Pre-breakout | VCP-adjacent | $322.79 | -2.0% | $329.49 | $301.02 | $386.43 |
-| 10 | RL | 60 (Weak VCP) | Pre-breakout | VCP-adjacent | $402.80 | -3.8% | $418.63 | $375.81 | $504.27 |
-| 11 | FDS | 60 (Weak VCP) | Early-post-breakout | VCP-adjacent | $324.69 | +0.2% | $323.99 | — | — |
-| 12 | TDY | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $687.30 | -1.5% | $697.67 | $584.20 | $924.61 |
-| 13 | PWR | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $697.00 | -3.5% | $722.21 | $521.80 | $1123.03 |
-| 14 | GNRC | 58 (Weak VCP) | Early-post-breakout | VCP-adjacent | $235.35 | +2.9% | $228.78 | $179.19 | $327.96 |
-| 15 | MAR | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $425.07 | -1.6% | $431.93 | $401.05 | $493.69 |
-| 16 | CRL | 58 (Weak VCP) | Overextended | VCP-adjacent | $361.59 | -4.8% | $379.63 | $308.56 | $521.77 |
-| 17 | MAS | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $86.56 | -0.3% | $86.85 | $81.32 | $97.91 |
-| 18 | CSX | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $52.72 | -1.6% | $53.60 | $48.93 | $62.94 |
-| 19 | WTW | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $350.42 | -0.3% | $351.51 | $308.37 | $437.79 |
-| 20 | ALLE | 56 (Weak VCP) | Overextended | VCP-adjacent | $191.23 | +14.8% | $166.63 | $149.72 | $200.45 |
+| 1 | HUM | 78 (Good VCP) | Early-post-breakout | Post-breakout | $429.61 | +2.3% | $419.97 | $365.44 | $529.03 |
+| 2 | RVTY | 66 (Developing VCP) | Early-post-breakout | VCP-adjacent | $157.53 | +0.4% | $156.91 | — | — |
+| 3 | NDSN | 63 (Developing VCP) | Pre-breakout | VCP-adjacent | $336.23 | -0.6% | $338.18 | $315.49 | $383.56 |
+| 4 | OKTA | 62 (Developing VCP)★ | Overextended | VCP-adjacent | $228.41 | -0.1% | $228.72 | $162.54 | $361.08 |
+| 5 | GEN | 61 (Developing VCP) | Early-post-breakout | Post-breakout | $32.27 | +3.4% | $31.20 | $28.59 | $36.42 |
+| 6 | URI | 60 (Developing VCP) | Pre-breakout | VCP-adjacent | $1137.73 | -2.7% | $1168.95 | $960.50 | $1585.85 |
+| 7 | EOG | 60 (Weak VCP)★ | Damaged | Damaged | $149.91 | -5.4% | $158.40 | $143.38 | $188.44 |
+| 8 | FDX | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $324.28 | -1.6% | $329.49 | $301.02 | $386.43 |
+| 9 | FDS | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $332.06 | -2.0% | $338.99 | — | — |
+| 10 | LH | 59 (Weak VCP) | Early-post-breakout | VCP-adjacent | $381.83 | +0.8% | $378.88 | — | — |
+| 11 | WTW | 58 (Weak VCP) | Early-post-breakout | VCP-adjacent | $355.61 | +1.2% | $351.51 | $308.37 | $437.79 |
+| 12 | GNRC | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $227.56 | -0.5% | $228.78 | $179.19 | $327.96 |
+| 13 | CRL | 58 (Weak VCP) | Overextended | VCP-adjacent | $363.49 | -4.2% | $379.63 | $308.56 | $521.77 |
+| 14 | IQV | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $265.18 | -5.7% | $281.24 | $241.54 | $360.64 |
+| 15 | VTRS | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $20.46 | -3.5% | $21.20 | $19.15 | $25.30 |
+| 16 | HST | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $25.80 | -0.8% | $26.02 | $23.80 | $30.46 |
+| 17 | TDY | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $673.80 | -3.4% | $697.67 | $584.20 | $924.61 |
+| 18 | TRGP | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $312.09 | -1.4% | $316.60 | $258.64 | $432.52 |
+| 19 | BDX | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $217.58 | -2.3% | $222.78 | $210.20 | $247.94 |
+| 20 | ALLE | 56 (Weak VCP) | Overextended | VCP-adjacent | $192.37 | +15.4% | $166.63 | $149.72 | $200.45 |
 
 ★ = State Cap applied (rating downgraded from raw score)
 
 ---
 
-## Section A: Pre-Breakout Watchlist (1 stock)
+## Section A: Pre-Breakout Watchlist (0 stocks)
 
-### 1. FDX - FedEx
-**Quality:** 61/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $322.79 | **Market Cap:** N/A | **Sector:** Industrials
+No actionable pre-breakout candidates found.
 
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 86/100 | 6/7 criteria |
-| Contraction Quality | 60/100 | 2 contractions: T1=11.4%, T2=7.7% |
-| Volume Pattern | 50/100 | Dry-up: 0.79 |
-| Pivot Proximity | 75/100 | -2.0% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 20/100 | RS Percentile: 10, Weighted RS: +9.4% |
-
-**Trade Setup:**
-- Pivot / Entry: $329.49
-- Stop-loss: $301.02
-- Take-profit: $386.43 (2.0:1 R:R)
-- Risk: 6.7%
-- Guidance: Watchlist - wait for tighter contraction near pivot
-
----
-
-## Section B: Extended / Quality VCP (19 stocks)
+## Section B: Extended / Quality VCP (20 stocks)
 
 ### 1. HUM - Humana
-**Quality:** 71/100 (Good VCP) | **State:** Early-post-breakout | **Type:** Post-breakout
-**Price:** $433.72 | **Market Cap:** N/A | **Sector:** Health Care
+**Quality:** 78/100 (Good VCP) | **State:** Early-post-breakout | **Type:** Post-breakout
+**Price:** $429.61 | **Market Cap:** N/A | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 60/100 | 2 contractions: T1=17.5%, T2=12.1% |
-| Volume Pattern | 30/100 | Dry-up: 1.11 |
-| Pivot Proximity | 65/100 | +3.3% from pivot (EXTENDED - Moderate chase risk) |
-| Relative Strength | 100/100 | RS Percentile: 97, Weighted RS: +50.1% |
+| Volume Pattern | 50/100 | Dry-up: 0.94 |
+| Pivot Proximity | 90/100 | +2.3% from pivot (ABOVE PIVOT (within 3%)) |
+| Relative Strength | 100/100 | RS Percentile: 96, Weighted RS: +48.2% |
 
 **Trade Setup:**
 - Pivot / Entry: $419.97
 - Stop-loss: $365.44
 - Take-profit: $529.03 (2.0:1 R:R)
-- Risk: 15.7%
-- Guidance: Buy on volume confirmation above pivot | WARNING: Stock is +3.3% above pivot - Minervini advises against chasing >5% above pivot
+- Risk: 14.9%
+- Guidance: Buy on volume confirmation above pivot
 
 ---
 
-### 2. GEN - Gen Digital
-**Quality:** 64/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** Post-breakout
-**Price:** $31.27 | **Market Cap:** N/A | **Sector:** Information Technology
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 90/100 | 7/7 criteria (raw 100, ext -10) |
-| Contraction Quality | 60/100 | 2 contractions: T1=35.4%, T2=7.4% |
-| Volume Pattern | 30/100 | Dry-up: 1.19 |
-| Pivot Proximity | 90/100 | +0.2% from pivot (ABOVE PIVOT (within 3%)) |
-| Relative Strength | 50/100 | RS Percentile: 32, Weighted RS: +13.8% |
-
-**Trade Setup:**
-- Pivot / Entry: $31.20
-- Stop-loss: $28.59
-- Take-profit: $36.42 (2.0:1 R:R)
-- Risk: 8.6%
-- Guidance: Watchlist - wait for tighter contraction near pivot
-
----
-
-### 3. RVTY - Revvity
-**Quality:** 64/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $155.26 | **Market Cap:** N/A | **Sector:** Health Care
+### 2. RVTY - Revvity
+**Quality:** 66/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
+**Price:** $157.53 | **Market Cap:** N/A | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 60/100 | Dry-up: 0.62 |
-| Pivot Proximity | 90/100 | -1.1% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 90/100 | RS Percentile: 94, Weighted RS: +39.0% |
+| Volume Pattern | 60/100 | Dry-up: 0.61 |
+| Pivot Proximity | 90/100 | +0.4% from pivot (ABOVE PIVOT (within 3%)) |
+| Relative Strength | 100/100 | RS Percentile: 95, Weighted RS: +44.9% |
 
 **Trade Setup:**
 - Pivot / Entry: $156.91
@@ -134,145 +94,146 @@
 
 ---
 
-### 4. URI - United Rentals
-**Quality:** 64/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $1165.46 | **Market Cap:** N/A | **Sector:** Industrials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 30/100 | 2 contractions: T1=13.8%, T2=17.0% |
-| Volume Pattern | 30/100 | Dry-up: 1.16 |
-| Pivot Proximity | 90/100 | -0.3% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 80/100 | RS Percentile: 77, Weighted RS: +23.9% |
-
-**Trade Setup:**
-- Pivot / Entry: $1168.95
-- Stop-loss: $960.50
-- Take-profit: $1585.85 (2.0:1 R:R)
-- Risk: 17.6%
-- Guidance: Watchlist - wait for tighter contraction near pivot
-
----
-
-### 5. NDSN - Nordson Corporation
-**Quality:** 63/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $339.86 | **Market Cap:** N/A | **Sector:** Industrials
+### 3. NDSN - Nordson Corporation
+**Quality:** 63/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $336.23 | **Market Cap:** N/A | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 30/100 | 2 contractions: T1=9.8%, T2=5.8% |
-| Volume Pattern | 40/100 | Dry-up: 0.87 |
-| Pivot Proximity | 90/100 | +0.5% from pivot (ABOVE PIVOT (within 3%)) |
-| Relative Strength | 60/100 | RS Percentile: 52, Weighted RS: +18.3% |
+| Volume Pattern | 40/100 | Dry-up: 0.89 |
+| Pivot Proximity | 90/100 | -0.6% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 60/100 | RS Percentile: 49, Weighted RS: +18.4% |
 
 **Trade Setup:**
 - Pivot / Entry: $338.18
 - Stop-loss: $315.49
 - Take-profit: $383.56 (2.0:1 R:R)
-- Risk: 7.2%
+- Risk: 6.2%
 - Guidance: Watchlist - wait for tighter contraction near pivot
 
 ---
 
-### 6. EMR - Emerson Electric
-**Quality:** 63/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** Post-breakout
-**Price:** $172.15 | **Market Cap:** N/A | **Sector:** Industrials
+### 4. OKTA - Okta, Inc.
+**Quality:** 62/100 (Developing VCP) ★ → Weak VCP | **State:** Overextended | **Type:** VCP-adjacent
+**Price:** $228.41 | **Market Cap:** N/A | **Sector:** Information Technology
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 90/100 | 7/7 criteria (raw 100, ext -10) |
+| Contraction Quality | 30/100 | 2 contractions: T1=21.9%, T2=28.2% |
+| Volume Pattern | 20/100 | Dry-up: 1.11 |
+| Pivot Proximity | 90/100 | -0.1% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 100/100 | RS Percentile: 99, Weighted RS: +101.0% |
+
+**Trade Setup:**
+- Pivot / Entry: $228.72
+- Stop-loss: $162.54
+- Take-profit: $361.08 (2.0:1 R:R)
+- Risk: 28.8%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 5. GEN - Gen Digital
+**Quality:** 61/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** Post-breakout
+**Price:** $32.27 | **Market Cap:** N/A | **Sector:** Information Technology
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 85/100 | 7/7 criteria (raw 100, ext -15) |
+| Contraction Quality | 60/100 | 2 contractions: T1=35.4%, T2=7.4% |
+| Volume Pattern | 30/100 | Dry-up: 1.25 |
+| Pivot Proximity | 65/100 | +3.4% from pivot (EXTENDED - Moderate chase risk) |
+| Relative Strength | 60/100 | RS Percentile: 50, Weighted RS: +18.4% |
+
+**Trade Setup:**
+- Pivot / Entry: $31.20
+- Stop-loss: $28.59
+- Take-profit: $36.42 (2.0:1 R:R)
+- Risk: 11.4%
+- Guidance: Watchlist - wait for tighter contraction near pivot | WARNING: Stock is +3.4% above pivot - Minervini advises against chasing >5% above pivot
+
+---
+
+### 6. URI - United Rentals
+**Quality:** 60/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $1137.73 | **Market Cap:** N/A | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 60/100 | 2 contractions: T1=13.2%, T2=6.5% |
-| Volume Pattern | 20/100 | Dry-up: 1.01 |
-| Pivot Proximity | 65/100 | +4.2% from pivot (EXTENDED - Moderate chase risk) |
-| Relative Strength | 60/100 | RS Percentile: 58, Weighted RS: +19.2% |
+| Contraction Quality | 30/100 | 2 contractions: T1=13.8%, T2=17.0% |
+| Volume Pattern | 30/100 | Dry-up: 1.10 |
+| Pivot Proximity | 75/100 | -2.7% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 70/100 | RS Percentile: 65, Weighted RS: +21.9% |
 
 **Trade Setup:**
-- Pivot / Entry: $165.24
-- Stop-loss: $152.97
-- Take-profit: $189.78 (2.0:1 R:R)
-- Risk: 11.1%
-- Guidance: Watchlist - wait for tighter contraction near pivot | WARNING: Stock is +4.2% above pivot - Minervini advises against chasing >5% above pivot
+- Pivot / Entry: $1168.95
+- Stop-loss: $960.50
+- Take-profit: $1585.85 (2.0:1 R:R)
+- Risk: 15.6%
+- Guidance: Watchlist - wait for tighter contraction near pivot
 
 ---
 
 ### 7. EOG - EOG Resources
-**Quality:** 62/100 (Developing VCP) ★ → No VCP | **State:** Damaged | **Type:** Damaged
-**Price:** $151.29 | **Market Cap:** N/A | **Sector:** Energy
+**Quality:** 60/100 (Weak VCP) ★ → No VCP | **State:** Damaged | **Type:** Damaged
+**Price:** $149.91 | **Market Cap:** N/A | **Sector:** Energy
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 86/100 | 6/7 criteria |
 | Contraction Quality | 60/100 | 2 contractions: T1=13.1%, T2=8.6% |
-| Volume Pattern | 40/100 | Dry-up: 1.28 |
-| Pivot Proximity | 75/100 | -4.5% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 40/100 | RS Percentile: 24, Weighted RS: +12.6% |
+| Volume Pattern | 40/100 | Dry-up: 1.26 |
+| Pivot Proximity | 60/100 | -5.4% from pivot (APPROACHING (5-8% below)) |
+| Relative Strength | 40/100 | RS Percentile: 16, Weighted RS: +12.3% |
 
 **Trade Setup:**
 - Pivot / Entry: $158.40
 - Stop-loss: $143.38
 - Take-profit: $188.44 (2.0:1 R:R)
-- Risk: 5.2%
+- Risk: 4.4%
 - Guidance: Not actionable as VCP
 
 ---
 
-### 8. BIIB - Biogen
-**Quality:** 61/100 (Developing VCP) ★ → Weak VCP | **State:** Overextended | **Type:** VCP-adjacent
-**Price:** $299.82 | **Market Cap:** N/A | **Sector:** Health Care
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 85/100 | 7/7 criteria (raw 100, ext -15) |
-| Contraction Quality | 30/100 | 2 contractions: T1=7.3%, T2=6.7% |
-| Volume Pattern | 60/100 | Dry-up: 0.94 |
-| Pivot Proximity | 35/100 | +14.9% from pivot (EXTENDED - Very high chase risk) |
-| Relative Strength | 100/100 | RS Percentile: 96, Weighted RS: +47.9% |
-
-**Trade Setup:**
-- Original pivot: $261.00 (current price is +14.9% above)
-- TRADE MISSED: Entry at current level requires 19.6% stop distance — not a valid setup.
-- Action: Wait for new base formation and a new pivot point.
-- Guidance: Monitor only - pattern needs more development | WARNING: Stock is +14.9% above pivot - Minervini advises against chasing >5% above pivot
-
----
-
-### 9. RL - Ralph Lauren Corporation
-**Quality:** 60/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $402.80 | **Market Cap:** N/A | **Sector:** Consumer Discretionary
+### 8. FDX - FedEx
+**Quality:** 59/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $324.28 | **Market Cap:** N/A | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 30/100 | 2 contractions: T1=5.5%, T2=9.3% |
-| Volume Pattern | 50/100 | Dry-up: 1.00 |
-| Pivot Proximity | 75/100 | -3.8% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 40/100 | RS Percentile: 28, Weighted RS: +13.0% |
+| Contraction Quality | 30/100 | 2 contractions: T1=10.6%, T2=7.7% |
+| Volume Pattern | 50/100 | Dry-up: 0.83 |
+| Pivot Proximity | 90/100 | -1.6% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 20/100 | RS Percentile: 12, Weighted RS: +11.5% |
 
 **Trade Setup:**
-- Pivot / Entry: $418.63
-- Stop-loss: $375.81
-- Take-profit: $504.27 (2.0:1 R:R)
-- Risk: 6.7%
+- Pivot / Entry: $329.49
+- Stop-loss: $301.02
+- Take-profit: $386.43 (2.0:1 R:R)
+- Risk: 7.2%
 - Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 10. FDS - FactSet
-**Quality:** 60/100 (Weak VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $324.69 | **Market Cap:** N/A | **Sector:** Financials
+### 9. FDS - FactSet
+**Quality:** 59/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $332.06 | **Market Cap:** N/A | **Sector:** Financials
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 60/100 | Dry-up: 0.60 |
-| Pivot Proximity | 90/100 | +0.2% from pivot (ABOVE PIVOT (within 3%)) |
-| Relative Strength | 60/100 | RS Percentile: 51, Weighted RS: +18.0% |
+| Volume Pattern | 60/100 | Dry-up: 0.59 |
+| Pivot Proximity | 75/100 | -2.0% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 70/100 | RS Percentile: 67, Weighted RS: +22.7% |
 
 **Trade Setup:**
-- Pivot / Entry: $323.99
+- Pivot / Entry: $338.99
 - Stop-loss: N/A
 - Take-profit: N/A
 - Risk: N/A
@@ -280,203 +241,245 @@
 
 ---
 
-### 11. TDY - Teledyne Technologies
-**Quality:** 59/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $687.30 | **Market Cap:** N/A | **Sector:** Information Technology
+### 10. LH - Labcorp
+**Quality:** 59/100 (Weak VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
+**Price:** $381.83 | **Market Cap:** N/A | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
-| Trend Template | 81/100 | 6/7 criteria (raw 86, ext -5) |
-| Contraction Quality | 40/100 | 3 contractions: T1=9.6%, T2=6.4%, T3=15.4% |
-| Volume Pattern | 40/100 | Dry-up: 0.79 |
-| Pivot Proximity | 90/100 | -1.5% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 50/100 | RS Percentile: 39, Weighted RS: +15.0% |
+| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
+| Contraction Quality | 0/100 | 0 contractions:  |
+| Volume Pattern | 40/100 | Dry-up: 0.99 |
+| Pivot Proximity | 90/100 | +0.8% from pivot (ABOVE PIVOT (within 3%)) |
+| Relative Strength | 90/100 | RS Percentile: 90, Weighted RS: +32.1% |
 
 **Trade Setup:**
-- Pivot / Entry: $697.67
-- Stop-loss: $584.20
-- Take-profit: $924.61 (2.0:1 R:R)
-- Risk: 15.0%
+- Pivot / Entry: $378.88
+- Stop-loss: N/A
+- Take-profit: N/A
+- Risk: N/A
 - Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 12. PWR - Quanta Services
-**Quality:** 59/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $697.00 | **Market Cap:** N/A | **Sector:** Industrials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 90/100 | 7/7 criteria (raw 100, ext -10) |
-| Contraction Quality | 40/100 | 3 contractions: T1=25.4%, T2=18.1%, T3=27.0% |
-| Volume Pattern | 30/100 | Dry-up: 1.18 |
-| Pivot Proximity | 75/100 | -3.5% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 60/100 | RS Percentile: 57, Weighted RS: +19.2% |
-
-**Trade Setup:**
-- Pivot / Entry: $722.21
-- Stop-loss: $521.80
-- Take-profit: $1123.03 (2.0:1 R:R)
-- Risk: 25.1%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 13. GNRC - Generac
+### 11. WTW - Willis Towers Watson
 **Quality:** 58/100 (Weak VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $235.35 | **Market Cap:** N/A | **Sector:** Industrials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 90/100 | 7/7 criteria (raw 100, ext -10) |
-| Contraction Quality | 30/100 | 2 contractions: T1=16.4%, T2=20.9% |
-| Volume Pattern | 30/100 | Dry-up: 1.12 |
-| Pivot Proximity | 90/100 | +2.9% from pivot (ABOVE PIVOT (within 3%)) |
-| Relative Strength | 60/100 | RS Percentile: 56, Weighted RS: +19.0% |
-
-**Trade Setup:**
-- Pivot / Entry: $228.78
-- Stop-loss: $179.19
-- Take-profit: $327.96 (2.0:1 R:R)
-- Risk: 23.9%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 14. MAR - Marriott International
-**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $425.07 | **Market Cap:** N/A | **Sector:** Consumer Discretionary
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=6.2% |
-| Volume Pattern | 40/100 | Dry-up: 0.94 |
-| Pivot Proximity | 90/100 | -1.6% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 80/100 | RS Percentile: 79, Weighted RS: +24.9% |
-
-**Trade Setup:**
-- Pivot / Entry: $431.93
-- Stop-loss: $401.05
-- Take-profit: $493.69 (2.0:1 R:R)
-- Risk: 5.7%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 15. CRL - Charles River Laboratories
-**Quality:** 58/100 (Weak VCP) | **State:** Overextended | **Type:** VCP-adjacent
-**Price:** $361.59 | **Market Cap:** N/A | **Sector:** Health Care
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
-| Contraction Quality | 0/100 | 1 contractions: T1=17.9% |
-| Volume Pattern | 40/100 | Dry-up: 0.74 |
-| Pivot Proximity | 75/100 | -4.8% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 100/100 | RS Percentile: 98, Weighted RS: +68.3% |
-
-**Trade Setup:**
-- Pivot / Entry: $379.63
-- Stop-loss: $308.56
-- Take-profit: $521.77 (2.0:1 R:R)
-- Risk: 14.7%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 16. MAS - Masco
-**Quality:** 57/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $86.56 | **Market Cap:** N/A | **Sector:** Industrials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
-| Contraction Quality | 0/100 | 1 contractions: T1=5.4% |
-| Volume Pattern | 40/100 | Dry-up: 0.86 |
-| Pivot Proximity | 90/100 | -0.3% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 80/100 | RS Percentile: 80, Weighted RS: +25.5% |
-
-**Trade Setup:**
-- Pivot / Entry: $86.85
-- Stop-loss: $81.32
-- Take-profit: $97.91 (2.0:1 R:R)
-- Risk: 6.0%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 17. CSX - CSX Corporation
-**Quality:** 57/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $52.72 | **Market Cap:** N/A | **Sector:** Industrials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=7.8% |
-| Volume Pattern | 40/100 | Dry-up: 0.96 |
-| Pivot Proximity | 90/100 | -1.6% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 70/100 | RS Percentile: 65, Weighted RS: +20.4% |
-
-**Trade Setup:**
-- Pivot / Entry: $53.60
-- Stop-loss: $48.93
-- Take-profit: $62.94 (2.0:1 R:R)
-- Risk: 7.2%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 18. WTW - Willis Towers Watson
-**Quality:** 57/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $350.42 | **Market Cap:** N/A | **Sector:** Financials
+**Price:** $355.61 | **Market Cap:** N/A | **Sector:** Financials
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
 | Contraction Quality | 30/100 | 2 contractions: T1=5.8%, T2=11.4% |
-| Volume Pattern | 30/100 | Dry-up: 1.15 |
-| Pivot Proximity | 90/100 | -0.3% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 40/100 | RS Percentile: 23, Weighted RS: +12.4% |
+| Volume Pattern | 30/100 | Dry-up: 1.14 |
+| Pivot Proximity | 90/100 | +1.2% from pivot (ABOVE PIVOT (within 3%)) |
+| Relative Strength | 50/100 | RS Percentile: 31, Weighted RS: +14.9% |
 
 **Trade Setup:**
 - Pivot / Entry: $351.51
 - Stop-loss: $308.37
 - Take-profit: $437.79 (2.0:1 R:R)
-- Risk: 12.0%
+- Risk: 13.3%
 - Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 19. ALLE - Allegion
+### 12. GNRC - Generac
+**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $227.56 | **Market Cap:** N/A | **Sector:** Industrials
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
+| Contraction Quality | 30/100 | 2 contractions: T1=16.4%, T2=20.9% |
+| Volume Pattern | 30/100 | Dry-up: 1.01 |
+| Pivot Proximity | 90/100 | -0.5% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 50/100 | RS Percentile: 41, Weighted RS: +16.4% |
+
+**Trade Setup:**
+- Pivot / Entry: $228.78
+- Stop-loss: $179.19
+- Take-profit: $327.96 (2.0:1 R:R)
+- Risk: 21.3%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 13. CRL - Charles River Laboratories
+**Quality:** 58/100 (Weak VCP) | **State:** Overextended | **Type:** VCP-adjacent
+**Price:** $363.49 | **Market Cap:** N/A | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
+| Contraction Quality | 0/100 | 1 contractions: T1=17.9% |
+| Volume Pattern | 40/100 | Dry-up: 0.77 |
+| Pivot Proximity | 75/100 | -4.2% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 100/100 | RS Percentile: 98, Weighted RS: +71.0% |
+
+**Trade Setup:**
+- Pivot / Entry: $379.63
+- Stop-loss: $308.56
+- Take-profit: $521.77 (2.0:1 R:R)
+- Risk: 15.1%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 14. IQV - IQVIA
+**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $265.18 | **Market Cap:** N/A | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 30/100 | 2 contractions: T1=11.3%, T2=13.2% |
+| Volume Pattern | 30/100 | Dry-up: 1.10 |
+| Pivot Proximity | 60/100 | -5.7% from pivot (APPROACHING (5-8% below)) |
+| Relative Strength | 70/100 | RS Percentile: 64, Weighted RS: +21.8% |
+
+**Trade Setup:**
+- Pivot / Entry: $281.24
+- Stop-loss: $241.54
+- Take-profit: $360.64 (2.0:1 R:R)
+- Risk: 8.9%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 15. VTRS - Viatris
+**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $20.46 | **Market Cap:** N/A | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=8.8% |
+| Volume Pattern | 40/100 | Dry-up: 0.94 |
+| Pivot Proximity | 75/100 | -3.5% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 90/100 | RS Percentile: 94, Weighted RS: +40.4% |
+
+**Trade Setup:**
+- Pivot / Entry: $21.20
+- Stop-loss: $19.15
+- Take-profit: $25.30 (2.0:1 R:R)
+- Risk: 6.4%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 16. HST - Host Hotels & Resorts
+**Quality:** 57/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $25.80 | **Market Cap:** N/A | **Sector:** Real Estate
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=7.6% |
+| Volume Pattern | 40/100 | Dry-up: 0.86 |
+| Pivot Proximity | 90/100 | -0.8% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 70/100 | RS Percentile: 69, Weighted RS: +23.3% |
+
+**Trade Setup:**
+- Pivot / Entry: $26.02
+- Stop-loss: $23.80
+- Take-profit: $30.46 (2.0:1 R:R)
+- Risk: 7.8%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 17. TDY - Teledyne Technologies
+**Quality:** 57/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $673.80 | **Market Cap:** N/A | **Sector:** Information Technology
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 86/100 | 6/7 criteria |
+| Contraction Quality | 40/100 | 3 contractions: T1=9.6%, T2=6.4%, T3=15.4% |
+| Volume Pattern | 40/100 | Dry-up: 0.81 |
+| Pivot Proximity | 75/100 | -3.4% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 40/100 | RS Percentile: 24, Weighted RS: +13.6% |
+
+**Trade Setup:**
+- Pivot / Entry: $697.67
+- Stop-loss: $584.20
+- Take-profit: $924.61 (2.0:1 R:R)
+- Risk: 13.3%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 18. TRGP - Targa Resources
+**Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $312.09 | **Market Cap:** N/A | **Sector:** Energy
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=17.5% |
+| Volume Pattern | 30/100 | Dry-up: 1.19 |
+| Pivot Proximity | 90/100 | -1.4% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 80/100 | RS Percentile: 82, Weighted RS: +28.0% |
+
+**Trade Setup:**
+- Pivot / Entry: $316.60
+- Stop-loss: $258.64
+- Take-profit: $432.52 (2.0:1 R:R)
+- Risk: 17.1%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 19. BDX - Becton Dickinson
+**Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $217.58 | **Market Cap:** N/A | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
+| Contraction Quality | 0/100 | 1 contractions: T1=4.7% |
+| Volume Pattern | 40/100 | Dry-up: 1.00 |
+| Pivot Proximity | 75/100 | -2.3% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 90/100 | RS Percentile: 86, Weighted RS: +30.0% |
+
+**Trade Setup:**
+- Pivot / Entry: $222.78
+- Stop-loss: $210.20
+- Take-profit: $247.94 (2.0:1 R:R)
+- Risk: 3.4%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 20. ALLE - Allegion
 **Quality:** 56/100 (Weak VCP) | **State:** Overextended | **Type:** VCP-adjacent
-**Price:** $191.23 | **Market Cap:** N/A | **Sector:** Industrials
+**Price:** $192.37 | **Market Cap:** N/A | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
 | Contraction Quality | 30/100 | 2 contractions: T1=6.5%, T2=9.2% |
-| Volume Pattern | 40/100 | Dry-up: 0.71 |
-| Pivot Proximity | 35/100 | +14.8% from pivot (EXTENDED - Very high chase risk) |
-| Relative Strength | 80/100 | RS Percentile: 82, Weighted RS: +25.7% |
+| Volume Pattern | 40/100 | Dry-up: 0.73 |
+| Pivot Proximity | 35/100 | +15.4% from pivot (EXTENDED - Very high chase risk) |
+| Relative Strength | 80/100 | RS Percentile: 80, Weighted RS: +27.1% |
 
 **Trade Setup:**
-- Original pivot: $166.63 (current price is +14.8% above)
-- TRADE MISSED: Entry at current level requires 21.7% stop distance — not a valid setup.
+- Original pivot: $166.63 (current price is +15.4% above)
+- TRADE MISSED: Entry at current level requires 22.2% stop distance — not a valid setup.
 - Action: Wait for new base formation and a new pivot point.
-- Guidance: Monitor only - pattern needs more development | WARNING: Stock is +14.8% above pivot - Minervini advises against chasing >5% above pivot
+- Guidance: Monitor only - pattern needs more development | WARNING: Stock is +15.4% above pivot - Minervini advises against chasing >5% above pivot
 
 ---
 
 ---
 
 ## Summary Statistics
-- **Total VCP Candidates:** 164
+- **Total VCP Candidates:** 169
 - **Textbook VCP:** 0
 - **Strong VCP:** 0
 - **Good VCP:** 1
-- **Developing VCP:** 6
-- **Weak / No VCP:** 157
+- **Developing VCP:** 4
+- **Weak / No VCP:** 164
 
 *Counts are based on final rating (after state caps).*
 
@@ -484,16 +487,16 @@
 
 | Sector | Count |
 |--------|-------|
-| Industrials | 31 |
-| Health Care | 30 |
+| Health Care | 35 |
+| Industrials | 30 |
 | Financials | 26 |
-| Information Technology | 24 |
-| Consumer Staples | 12 |
+| Information Technology | 20 |
+| Consumer Staples | 14 |
 | Consumer Discretionary | 11 |
-| Energy | 9 |
-| Materials | 8 |
+| Energy | 10 |
+| Materials | 9 |
 | Real Estate | 7 |
-| Communication Services | 4 |
+| Communication Services | 5 |
 | Utilities | 2 |
 
 ### API Usage
